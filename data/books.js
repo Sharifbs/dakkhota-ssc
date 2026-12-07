@@ -36,6 +36,7 @@ DK.books = [
       { n: 12, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২২', ready: true, part: true },
       { n: 13, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৩', ready: true, part: true },
       { n: 14, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৪', ready: true, part: true },
+      { n: 15, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৫', ready: true, part: true },
       { n: 12, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২২', ready: true },
       { n: 13, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৩', ready: true },
       { n: 14, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৪', ready: true },
@@ -58,7 +59,8 @@ DK.books = [
       { n: 11, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২১', ready: true },
       { n: 12, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২২', ready: true, part: true },
       { n: 13, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৩', ready: true, part: true },
-      { n: 14, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৪', ready: true, part: true }
+      { n: 14, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৪', ready: true, part: true },
+      { n: 15, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৫', ready: true, part: true }
     ]
   }
 ];
