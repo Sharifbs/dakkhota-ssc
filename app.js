@@ -187,7 +187,7 @@
   function chapter(b, d) {
     crumb.textContent = b.t + ' · ' + chw(b) + bn(d.num);
     var base = '#' + b.id + '-' + d.num + '-';
-    var h = band('অধ্যায় ' + bn(d.num) + ': ' + d.title, d.en);
+    var h = band(chw(b) + bn(d.num) + ': ' + d.title, d.en);
     h += '<div class="grid2"><div class="card"><div class="ct">📘 পাঠ ও সহজ ব্যাখ্যা</div><div class="links">' +
       d.lessons.map(function (l, i) { return '<a class="lnk" href="' + base + 'l' + (i + 1) + '"><span class="no">' + bn(i + 1) + '</span>' + l.t + '</a>'; }).join('') +
       '</div></div><div class="card"><div class="ct">📝 প্রশ্ন ও অনুশীলন</div><div class="links">' +
@@ -195,7 +195,7 @@
         return '<a class="lnk q" href="' + base + q.id + '"><span class="no">' + ['✍', '🧩', '✔', '🏛', '➕'][i % 5] + '</span>' + q.t + (q.soon ? '<span class="tag">শীঘ্রই</span>' : '') + '</a>';
       }).join('') + (b.id === 'acc' ? '<a class="lnk q" href="#acc-mcqt-' + d.num + '"><span class="no">⏱</span>এমসিকিউ মডেল টেস্ট (সময় ধরে)</a>' : '') + '</div></div></div>';
     h += '<div class="pager"><a href="#' + b.id + '">← সূচিপত্র</a><a href="#home">🏠 হোম</a><a href="' + base + 'l1">শুরু করো →</a></div>';
-    setView(h, 'অধ্যায় ' + bn(d.num) + ': ' + d.title);
+    setView(h, chw(b) + bn(d.num) + ': ' + d.title);
   }
 
   function pager(b, d, id) {
@@ -217,7 +217,7 @@
     if (l.html) h += '<div class="sub">💡 সহজ ব্যাখ্যা ও নোট</div><div class="content">' + l.html + '</div>';
     h += pager(b, d, 'l' + k) + '</div>';
     setView(h, 'পাঠ ' + bn(k) + ': ' + l.t);
-    markSeen(b, d, 'l' + k, 'অধ্যায় ' + bn(d.num) + ' · পাঠ ' + bn(k) + ': ' + l.t);
+    markSeen(b, d, 'l' + k, chw(b) + bn(d.num) + ' · পাঠ ' + bn(k) + ': ' + l.t);
     enhance();
   }
 
@@ -238,7 +238,7 @@
     }
     h += pager(b, d, q.id) + '</div>';
     setView(h, q.t);
-    markSeen(b, d, q.id, 'অধ্যায় ' + bn(d.num) + ' · ' + q.t.replace(/<[^>]+>/g, ''));
+    markSeen(b, d, q.id, chw(b) + bn(d.num) + ' · ' + q.t.replace(/<[^>]+>/g, ''));
     enhance();
     if (q.quiz) bindQuiz(b, d, q);
   }
@@ -305,6 +305,37 @@
       all.forEach(function (c) { c.classList.toggle('open', open); var b = $('.showans', c); if (b) b.textContent = open ? '🙈 উত্তর লুকাও' : '👁 উত্তর দেখুন'; });
       tc.textContent = open ? 'সব উত্তর লুকাও' : 'সব উত্তর দেখাও';
     };
+    /* 🔊 text-to-speech for English phrases */
+    var canSay = 'speechSynthesis' in window;
+    $$('.content .say').forEach(function (el) {
+      if (!canSay || el.dataset.sv) return; el.dataset.sv = 1;
+      var bt = document.createElement('button'); bt.className = 'saybtn'; bt.type = 'button'; bt.title = 'শোনো'; bt.textContent = '🔊';
+      bt.onclick = function () {
+        speechSynthesis.cancel();
+        var u = new SpeechSynthesisUtterance(el.textContent.replace(/[✗✓]/g, '')); u.lang = 'en-US'; u.rate = +(store('rate') || 0.9);
+        var v = speechSynthesis.getVoices().filter(function (x) { return /^en(-|_)(US|GB)/.test(x.lang); })[0]; if (v) u.voice = v;
+        speechSynthesis.speak(u);
+      };
+      el.insertBefore(bt, el.firstChild);
+    });
+    /* 🎤 voice recorder for speaking tasks */
+    $$('.content .rec').forEach(function (box) {
+      if (box.dataset.rv) return; box.dataset.rv = 1;
+      if (!(navigator.mediaDevices && window.MediaRecorder)) { box.innerHTML = '<small>এই ব্রাউজারে রেকর্ডিং সমর্থিত নয়। ফোনের ভয়েস রেকর্ডার ব্যবহার করো।</small>'; return; }
+      var b = document.createElement('button'); b.className = 'btn recbtn'; b.type = 'button'; b.textContent = '🎤 রেকর্ড শুরু করো';
+      var au = document.createElement('audio'); au.controls = true; au.style.display = 'none';
+      box.appendChild(b); box.appendChild(au);
+      var mr = null, chunks = [];
+      b.onclick = function () {
+        if (mr && mr.state === 'recording') { mr.stop(); return; }
+        navigator.mediaDevices.getUserMedia({ audio: true }).then(function (st) {
+          chunks = []; mr = new MediaRecorder(st);
+          mr.ondataavailable = function (e) { chunks.push(e.data); };
+          mr.onstop = function () { st.getTracks().forEach(function (t) { t.stop(); }); au.src = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' })); au.style.display = 'block'; b.textContent = '🎤 আবার রেকর্ড করো'; b.classList.remove('on'); };
+          mr.start(); b.textContent = '⏹ থামাও'; b.classList.add('on');
+        }, function () { alert('মাইক্রোফোন ব্যবহারের অনুমতি দাও।'); });
+      };
+    });
     $$('.pageimg').forEach(function (im) { im.onclick = function () { $('#lbimg').src = im.src; $('#lb').classList.add('on'); }; });
   }
   document.addEventListener('click', function (e) {
