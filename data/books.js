@@ -1,5 +1,28 @@
 DK.books = [
   {
+    id: 'math', lvl: 'SSC', t: 'গণিত', en: 'Mathematics', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
+    cover: 'img/math/book/p001.webp', contents: 'img/math/book/p005.webp',
+    chapters: [
+      { n: 1, t: 'বাস্তব সংখ্যা', ready: true },
+      { n: 2, t: 'সেট ও ফাংশন', ready: false },
+      { n: 3, t: 'বীজগাণিতিক রাশি', ready: false },
+      { n: 4, t: 'সূচক ও লগারিদম', ready: false },
+      { n: 5, t: 'এক চলকবিশিষ্ট সমীকরণ', ready: false },
+      { n: 6, t: 'রেখা, কোণ ও ত্রিভুজ', ready: false },
+      { n: 7, t: 'ব্যবহারিক জ্যামিতি', ready: false },
+      { n: 8, t: 'বৃত্ত', ready: false },
+      { n: 9, t: 'ত্রিকোণমিতিক অনুপাত', ready: false },
+      { n: 10, t: 'দূরত্ব ও উচ্চতা', ready: false },
+      { n: 11, t: 'বীজগাণিতিক অনুপাত ও সমানুপাত', ready: false },
+      { n: 12, t: 'দুই চলকবিশিষ্ট সরল সহসমীকরণ', ready: false },
+      { n: 13, t: 'সসীম ধারা', ready: false },
+      { n: 14, t: 'অনুপাত, সদৃশতা ও প্রতিসমতা', ready: false },
+      { n: 15, t: 'ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য', ready: false },
+      { n: 16, t: 'পরিমিতি', ready: false },
+      { n: 17, t: 'পরিসংখ্যান', ready: false }
+    ]
+  },
+  {
     id: 'acc', lvl: 'SSC', t: 'হিসাববিজ্ঞান', en: 'Accounting', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
     cover: 'img/acc/book/p001.webp', contents: 'img/acc/book/p005.webp',
     chapters: [
