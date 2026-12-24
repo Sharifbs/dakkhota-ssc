@@ -59,6 +59,33 @@ DK.books = [
     ]
   },
   {
+    id: 'egc', lvl: 'SSC', t: 'English Grammar and Composition', en: 'English 2nd Paper', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
+    cover: 'img/egc/book/p001.webp', contents: 'img/egc/book/p005.webp',
+    chapters: [
+      { n: 1, t: 'Unit 1: The Noun', ready: true },
+      { n: 2, t: 'Unit 2: Pronouns and Possessives', ready: false },
+      { n: 3, t: 'Unit 3: Adjectives', ready: false },
+      { n: 4, t: 'Unit 4: Verbs and Tenses', ready: false },
+      { n: 5, t: 'Unit 5: Verbs: Modals', ready: false },
+      { n: 6, t: 'Unit 6: Kinds of Verbs', ready: false },
+      { n: 7, t: 'Unit 7: The Adverb', ready: false },
+      { n: 8, t: 'Unit 8: The Preposition', ready: false },
+      { n: 9, t: 'Unit 9: Sentences', ready: false },
+      { n: 10, t: 'Unit 10: Introductory ‘it’ & ‘there’', ready: false },
+      { n: 11, t: 'Unit 11: Conditionals', ready: false },
+      { n: 12, t: 'Unit 12: The Passive', ready: false },
+      { n: 13, t: 'Unit 13: Speech', ready: false },
+      { n: 14, t: 'Unit 14: Letters', ready: false },
+      { n: 15, t: 'Unit 15: CV & Cover Letter', ready: false },
+      { n: 16, t: 'Unit 16: E-mails', ready: false },
+      { n: 17, t: 'Unit 17: Short Composition: Paragraphs', ready: false },
+      { n: 18, t: 'Unit 18: Short Composition', ready: false },
+      { n: 19, t: 'Unit 19: Completing Stories', ready: false },
+      { n: 20, t: 'Unit 20: Writing Summaries', ready: false },
+      { n: 21, t: 'Unit 21: Describing Graphs and Charts', ready: false }
+    ]
+  },
+  {
     id: 'ent', lvl: 'SSC', t: 'ব্যবসায় উদ্যোগ', en: 'Business Entrepreneurship', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
     cover: 'img/ent/book/p001.webp', contents: 'img/ent/book/p005.webp',
     chapters: [
