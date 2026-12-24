@@ -81,7 +81,7 @@ DK.books = [
     chapters: [
       { n: 1, t: 'অর্থায়ন ও ব্যবসায় অর্থায়ন', ready: true },
       { n: 2, t: 'অর্থায়নের উৎস', ready: true },
-      { n: 3, t: 'অর্থের সময়মূল্য', ready: false },
+      { n: 3, t: 'অর্থের সময়মূল্য', ready: true },
       { n: 4, t: 'ঝুঁকি ও অনিশ্চয়তা', ready: false },
       { n: 5, t: 'মূলধন আয়-ব্যয় প্রাক্কলন', ready: false },
       { n: 6, t: 'মূলধন ব্যয়', ready: false },
