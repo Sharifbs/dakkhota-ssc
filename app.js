@@ -88,7 +88,8 @@
   ICON.bsp = '<path d="M4 6c3-1.5 5-1.5 8 0 3-1.5 5-1.5 8 0v13c-3-1.5-5-1.5-8 0-3-1.5-5-1.5-8 0z"/><path d="M12 6v13"/>';
   ICON.eft = '<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.5 2.5 2.5 13.5 0 16M12 4c-2.5 2.5-2.5 13.5 0 16"/>';
   ICON.egc = '<path d="M5 18l4-12h1l4 12M6.5 14h6"/><path d="M15 10h5M15 14h5M15 18h5"/>';
-  TONE.math = 'navy'; TONE.bsh = 'amber'; TONE.bgr = 'teal'; TONE.bsp = 'plum'; TONE.eft = 'indigo'; TONE.egc = 'teal';
+  TONE.math = 'navy'; TONE.spk = 'plum';
+  ICON.spk = '<path d="M4 5h12a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 9h7M7 12h4"/><path d="M20 9h1a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-1v2l-3-2h-3"/>'; TONE.bsh = 'amber'; TONE.bgr = 'teal'; TONE.bsp = 'plum'; TONE.eft = 'indigo'; TONE.egc = 'teal';
   /* ---------- classes & groups ---------- */
   var GRP = { acc: 'bus', fin: 'bus', ent: 'bus', hac1: 'bus', hac2: 'bus' };
   var GRPS = [{ k: 'com', t: 'সাধারণ (সবার জন্য)' }, { k: 'sci', t: 'বিজ্ঞান' }, { k: 'bus', t: 'ব্যবসায় শিক্ষা' }, { k: 'hum', t: 'মানবিক' }];
@@ -110,7 +111,7 @@
     var r = readyN(b), tot = (b.chapters || []).length, sn = seen(), done = 0;
     (b.chapters || []).forEach(function (c) { if (sn[b.id + '-' + c.n]) done++; });
     var meta = b.soon ? 'শীঘ্রই আসছে' : bn(r) + '/' + bn(tot) + ' অধ্যায় খোলা' + (done ? ' · তুমি পড়েছ ' + bn(done) + 'টি' : '');
-    var art = '<div class="hm-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' + (ICON[b.id] || ICON.acc) + '</svg><span class="hm-lvtag">' + b.lvl + '</span></div>';
+    var art = '<div class="hm-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' + (ICON[b.id] || ICON.acc) + '</svg><span class="hm-lvtag">' + (b.lvl === 'ALL' ? 'সব শ্রেণি' : b.lvl) + '</span></div>';
     return '<a class="hm-book t-' + (TONE[b.id] || 'navy') + (b.soon ? ' soon' : '') + '" href="' + (b.soon ? '#home' : '#' + b.id) + '">' + art +
       '<div class="hm-bb"><div class="hm-en">' + b.en + '</div><h3>' + b.t + '</h3><div class="hm-meta">' + meta + '</div>' +
       (tot ? '<div class="hm-bar"><i style="width:' + Math.round(100 * (done || r) / tot) + '%"></i></div>' : '<div class="hm-bar"></div>') +
@@ -138,6 +139,8 @@
       h += '<h2 class="hm-pick">তোমার বইগুলো</h2>' + (bs.length ? '<div class="hm-books">' + bs.map(subjCard).join('') + '</div>' : soonBox(c.t));
       h += '<h2 class="hm-pick">অন্য শ্রেণি</h2>';
     } else h += '<h2 class="hm-pick">তোমার শ্রেণি বেছে নাও</h2>';
+    var sp = DK.books.filter(function (b) { return b.lvl === 'ALL'; });
+    if (sp.length) h = h.replace('<h2 class="hm-pick">' + (c ? 'অন্য শ্রেণি' : 'তোমার শ্রেণি বেছে নাও'), '<h2 class="hm-pick">⭐ বিশেষ কোর্স</h2><div class="hm-books">' + sp.map(subjCard).join('') + '</div><h2 class="hm-pick">' + (c ? 'অন্য শ্রেণি' : 'তোমার শ্রেণি বেছে নাও'));
     setView(h + clsPicker());
   }
   function classPage(k, g) {
@@ -156,6 +159,8 @@
     bs.sort(function (x, y) { return (GRP[y.id] ? 1 : 0) - (GRP[x.id] ? 1 : 0); });
     var gb = c.grp && g !== 'com' ? bs.filter(function (b) { return GRP[b.id] === g; }) : bs;
     h += gb.length ? '<div class="hm-books">' + bs.map(subjCard).join('') + '</div>' : soonBox(c.t + (c.grp && g !== 'com' ? ' (' + GRPS.filter(function (x) { return x.k === g; })[0].t + ')' : ''));
+    var sp2 = DK.books.filter(function (b) { return b.lvl === 'ALL'; });
+    if (sp2.length) h += '<h2 class="hm-pick">⭐ বিশেষ কোর্স</h2><div class="hm-books">' + sp2.map(subjCard).join('') + '</div>';
     setView(h, c.t);
   }
   function level(lv) { classPage(lv === 'HSC' ? '11' : '9'); }
@@ -163,7 +168,7 @@
   function book(b) {
     crumb.textContent = b.t;
     var h = b.cover ? '<img class="coverimg" src="' + b.cover + '" alt="' + b.t + ' বইয়ের প্রচ্ছদ">' : '';
-    h += band(b.lvl + ' ' + b.t, b.cls);
+    h += band((b.lvl === 'ALL' ? '' : b.lvl + ' ') + b.t, b.cls);
     if (b.contents) h += '<div class="card"><div class="ct">📖 বইয়ের সূচিপত্র</div><img class="pageimg" src="' + b.contents + '" alt="সূচিপত্র"><div class="zoomhint">ছবিতে চাপ দিলে বড় করে দেখা যাবে</div></div>';
     h += '<div class="card"><div class="ct">📚 অধ্যায়সমূহ</div><div class="links">' + b.chapters.map(function (c) {
       return '<a class="lnk' + (c.ready ? '' : ' off') + '" href="#' + b.id + '-' + c.n + '"><span class="no">' + bn(c.n) + '</span>' + c.t + (c.ready ? (c.part ? '<span class="tag">চলমান</span>' : '') : '<span class="tag">শীঘ্রই</span>') + '</a>';

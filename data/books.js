@@ -1,5 +1,25 @@
 DK.books = [
   {
+    id: 'spk', lvl: 'ALL', t: 'Spoken English Mastery', en: 'বিশেষ কোর্স · সব শ্রেণির জন্য', cls: 'দক্ষতা বিশেষ কোর্স · ষষ্ঠ থেকে দ্বাদশ শ্রেণি',
+    chapters: [
+      { n: 1, t: 'Unit 1: Greetings & Introductions', ready: true },
+      { n: 2, t: 'Unit 2: Daily Routine & Habits', ready: false },
+      { n: 3, t: 'Unit 3: Family & Friends', ready: false },
+      { n: 4, t: 'Unit 4: At School & Classroom English', ready: false },
+      { n: 5, t: 'Unit 5: Asking Questions & Giving Answers', ready: false },
+      { n: 6, t: 'Unit 6: Directions & Places', ready: false },
+      { n: 7, t: 'Unit 7: Shopping & Money', ready: false },
+      { n: 8, t: 'Unit 8: Food & Restaurant', ready: false },
+      { n: 9, t: 'Unit 9: Telephone Conversation', ready: false },
+      { n: 10, t: 'Unit 10: Expressing Feelings & Opinions', ready: false },
+      { n: 11, t: 'Unit 11: Making Requests, Offers & Apologies', ready: false },
+      { n: 12, t: 'Unit 12: Talking About Past & Future Plans', ready: false },
+      { n: 13, t: 'Unit 13: Presentation & Public Speaking', ready: false },
+      { n: 14, t: 'Unit 14: Interview & Viva Practice', ready: false },
+      { n: 15, t: 'Unit 15: Common Mistakes & Pronunciation', ready: false }
+    ]
+  },
+  {
     id: 'math', lvl: 'SSC', t: 'গণিত', en: 'Mathematics', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
     cover: 'img/math/book/p001.webp', contents: 'img/math/book/p005.webp',
     chapters: [
