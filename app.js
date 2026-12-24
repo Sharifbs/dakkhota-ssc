@@ -64,11 +64,11 @@
 
   function band(t, sub) { return '<div class="band"><h1>' + t + '</h1>' + (sub ? '<p>' + sub + '</p>' : '') + '</div>'; }
   function footer() {
-    return '<footer><img src="' + DK.icon + '" alt="">© Dakkhota · SSC ও HSC ব্যবসায় শিক্ষা<br><a class="wa-line" href="https://wa.me/8801716247713" target="_blank" rel="noopener">যোগাযোগ (WhatsApp): ০১৭১৬-২৪৭৭১৩</a><br>পাঠ্যবইয়ের পাতা: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), বাংলাদেশ</footer>';
+    return '<footer><img src="' + DK.icon + '" alt="">© Dakkhota · ষষ্ঠ থেকে দ্বাদশ শ্রেণির ডিজিটাল পাঠশালা<br><a class="wa-line" href="https://wa.me/8801716247713" target="_blank" rel="noopener">যোগাযোগ (WhatsApp): ০১৭১৬-২৪৭৭১৩</a><br>পাঠ্যবইয়ের পাতা: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), বাংলাদেশ</footer>';
   }
   function setView(html, title) {
     app.innerHTML = html + footer();
-    document.title = title ? title + ' | Dakkhota' : 'Dakkhota | SSC ও HSC ব্যবসায় শিক্ষা';
+    document.title = title ? title + ' | Dakkhota' : 'Dakkhota | ষষ্ঠ থেকে দ্বাদশ শ্রেণি';
     window.scrollTo(0, 0);
   }
 
@@ -82,39 +82,83 @@
   };
   var TONE = { acc: 'teal', fin: 'indigo', ent: 'amber', hac1: 'navy', hac2: 'plum' };
   var LV = { SSC: { t: 'SSC', sub: 'মাধ্যমিক · নবম-দশম শ্রেণি', tone: 'lv-ssc' }, HSC: { t: 'HSC', sub: 'উচ্চ মাধ্যমিক · একাদশ-দ্বাদশ শ্রেণি', tone: 'lv-hsc' } };
+  ICON.math = '<path d="M4 4h16v16H4z"/><path d="M8 8h3M9.5 6.5v3M14 8h3M7 15l3 3M10 15l-3 3M14 15.5h3M14 17.5h3"/>';
+  ICON.bsh = '<path d="M5 4h9l5 5v11H5z"/><path d="M14 4v5h5M8 13h8M8 16h6"/>';
+  ICON.bgr = '<path d="M4 19l6-14h1l6 14M6.5 14h8"/><path d="M18 5v6M15 8h6"/>';
+  ICON.bsp = '<path d="M4 6c3-1.5 5-1.5 8 0 3-1.5 5-1.5 8 0v13c-3-1.5-5-1.5-8 0-3-1.5-5-1.5-8 0z"/><path d="M12 6v13"/>';
+  ICON.eft = '<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.5 2.5 2.5 13.5 0 16M12 4c-2.5 2.5-2.5 13.5 0 16"/>';
+  ICON.egc = '<path d="M5 18l4-12h1l4 12M6.5 14h6"/><path d="M15 10h5M15 14h5M15 18h5"/>';
+  TONE.math = 'navy'; TONE.bsh = 'amber'; TONE.bgr = 'teal'; TONE.bsp = 'plum'; TONE.eft = 'indigo'; TONE.egc = 'teal';
+  /* ---------- classes & groups ---------- */
+  var GRP = { acc: 'bus', fin: 'bus', ent: 'bus', hac1: 'bus', hac2: 'bus' };
+  var GRPS = [{ k: 'com', t: 'সাধারণ (সবার জন্য)' }, { k: 'sci', t: 'বিজ্ঞান' }, { k: 'bus', t: 'ব্যবসায় শিক্ষা' }, { k: 'hum', t: 'মানবিক' }];
+  var CLS = [
+    { k: '6', t: 'ষষ্ঠ শ্রেণি', st: 'নিম্ন মাধ্যমিক' }, { k: '7', t: 'সপ্তম শ্রেণি', st: 'নিম্ন মাধ্যমিক' }, { k: '8', t: 'অষ্টম শ্রেণি', st: 'নিম্ন মাধ্যমিক' },
+    { k: '9', t: 'নবম-দশম শ্রেণি', st: 'মাধ্যমিক (SSC)', lvl: 'SSC', grp: 1 }, { k: '11', t: 'একাদশ-দ্বাদশ শ্রেণি', st: 'উচ্চ মাধ্যমিক (HSC)', lvl: 'HSC', grp: 1 }];
+  function findCls(k) { return CLS.filter(function (c) { return c.k === k; })[0]; }
+  function clsBooks(c, g) {
+    if (!c || !c.lvl) return [];
+    return DK.books.filter(function (b) { var bg = GRP[b.id] || 'com'; return b.lvl === c.lvl && (!g || bg === 'com' || bg === g); });
+  }
   function readyN(b) { return (b.chapters || []).filter(function (c) { return c.ready; }).length; }
+  function seen() { return store('seen') || {}; }
+  function markSeen(b, d, id, t) {
+    var s = seen(); s[b.id + '-' + d.num] = 1; store('seen', s);
+    store('last', { h: '#' + b.id + '-' + d.num + '-' + id, b: b.t, t: t });
+  }
   function subjCard(b) {
-    var r = readyN(b), tot = (b.chapters || []).length;
-    var meta = b.soon ? 'শীঘ্রই আসছে' : bn(r) + '/' + bn(tot) + ' অধ্যায় পড়া যাচ্ছে';
+    var r = readyN(b), tot = (b.chapters || []).length, sn = seen(), done = 0;
+    (b.chapters || []).forEach(function (c) { if (sn[b.id + '-' + c.n]) done++; });
+    var meta = b.soon ? 'শীঘ্রই আসছে' : bn(r) + '/' + bn(tot) + ' অধ্যায় খোলা' + (done ? ' · তুমি পড়েছ ' + bn(done) + 'টি' : '');
     var art = '<div class="hm-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' + (ICON[b.id] || ICON.acc) + '</svg><span class="hm-lvtag">' + b.lvl + '</span></div>';
-    return '<a class="hm-book t-' + (TONE[b.id] || 'navy') + (b.soon ? ' soon' : '') + '" href="' + (b.soon ? '#lvl-' + b.lvl : '#' + b.id) + '">' + art +
+    return '<a class="hm-book t-' + (TONE[b.id] || 'navy') + (b.soon ? ' soon' : '') + '" href="' + (b.soon ? '#home' : '#' + b.id) + '">' + art +
       '<div class="hm-bb"><div class="hm-en">' + b.en + '</div><h3>' + b.t + '</h3><div class="hm-meta">' + meta + '</div>' +
-      (tot ? '<div class="hm-bar"><i style="width:' + Math.round(100 * r / tot) + '%"></i></div>' : '<div class="hm-bar"></div>') +
-      '<span class="hm-go">' + (b.soon ? 'শীঘ্রই' : 'পড়া শুরু করো') + ' <em>→</em></span></div></a>';
+      (tot ? '<div class="hm-bar"><i style="width:' + Math.round(100 * (done || r) / tot) + '%"></i></div>' : '<div class="hm-bar"></div>') +
+      '<span class="hm-go">' + (b.soon ? 'শীঘ্রই' : (done ? 'আবার পড়ো' : 'পড়া শুরু করো')) + ' <em>→</em></span></div></a>';
+  }
+  function soonBox(t) { return '<div class="soonbox"><div class="big">📚</div><h3>' + t + ' শীঘ্রই আসছে</h3><p>এই অংশের বই ও নোট তৈরি হচ্ছে। খুব শিগগির যোগ হবে।</p></div>'; }
+  function clsPicker() {
+    return '<div class="cl-grid">' + CLS.map(function (c) {
+      var n = clsBooks(c).length;
+      return '<a class="cl-card' + (n ? '' : ' off') + '" href="#c-' + c.k + '"><span class="cl-st">' + c.st + '</span><b>' + c.t + '</b><span class="cl-n">' + (n ? bn(n) + 'টি বই' : 'শীঘ্রই আসছে') + '</span></a>';
+    }).join('') + '</div>';
   }
   function home() {
     crumb.textContent = '';
+    var me = store('me'), c = me && findCls(me.c), last = store('last');
     var nCh = DK.books.reduce(function (s, b) { return s + readyN(b); }, 0);
     var h = '<section class="hm-hero"><div class="hm-glow"></div>' +
-      '<div class="hm-brand"><span class="hm-logo"><img src="' + DK.icon + '" alt=""></span><div><div class="hm-name">Dakkhota</div><div class="hm-tag">দক্ষতা · ব্যবসায় শিক্ষা</div></div></div>' +
-      '<h1 class="hm-h1">ব্যবসায় শিক্ষার পূর্ণাঙ্গ <span>ডিজিটাল পাঠশালা</span></h1>' +
-      '<p class="hm-sub">অধ্যায়ভিত্তিক সহজ ব্যাখ্যা, সৃজনশীল ও বহুনির্বাচনি প্রশ্ন, বোর্ড প্রশ্ন আর মডেল টেস্ট — SSC ও HSC দুই স্তরেই।</p>' +
-      '<div class="hm-stats"><div><b>' + bn(nCh) + '</b><span>অধ্যায় পড়া যাচ্ছে</span></div><div><b>৩,০০০+</b><span>এমসিকিউ</span></div><div><b>৭০</b><span>বোর্ড ও মডেল টেস্ট</span></div></div>' +
-      '</section><h2 class="hm-pick">তোমার স্তর বেছে নাও</h2><div class="lv-grid">';
-    ['SSC', 'HSC'].forEach(function (lv) {
-      var bs = DK.books.filter(function (b) { return b.lvl === lv; });
-      h += '<a class="lv-card ' + LV[lv].tone + '" href="#lvl-' + lv + '"><div class="lv-top"><span class="lv-big">' + lv + '</span><span class="lv-sub">' + LV[lv].sub + '</span></div>' +
-        '<div class="lv-subj">' + bs.map(function (b) {
-          return '<span class="lv-chip' + (b.soon ? ' off' : '') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + (ICON[b.id] || ICON.acc) + '</svg>' + b.t + (b.soon ? ' <i>শীঘ্রই</i>' : '') + '</span>';
-        }).join('') + '</div><span class="lv-go">বিষয়গুলো দেখো <em>→</em></span></a>';
-    });
-    setView(h + '</div>');
+      '<div class="hm-brand"><span class="hm-logo"><img src="' + DK.icon + '" alt=""></span><div><div class="hm-name">Dakkhota</div><div class="hm-tag">দক্ষতা · ষষ্ঠ থেকে দ্বাদশ শ্রেণি</div></div></div>' +
+      (c ? '<h1 class="hm-h1">তোমার শ্রেণি: <span>' + c.t + '</span></h1><p class="hm-sub">' + c.st + (me.g ? ' · ' + GRPS.filter(function (x) { return x.k === me.g; })[0].t : '') + ' · <a class="hm-chg" href="#c-' + c.k + '">শ্রেণি/বিভাগ বদলাও</a></p>'
+         : '<h1 class="hm-h1">ষষ্ঠ থেকে দ্বাদশ শ্রেণির <span>ডিজিটাল পাঠশালা</span></h1><p class="hm-sub">পাঠ্যবইয়ের পাতা, অধ্যায়ভিত্তিক সহজ নোট, বোর্ড প্রশ্ন আর অনুশীলন। সম্পূর্ণ বিনামূল্যে।</p>') +
+      (last ? '<a class="hm-last" href="' + last.h + '"><span>▶ যেখানে থেমেছিলে</span><b>' + esc(last.b) + '</b><small>' + esc(last.t) + '</small></a>' : '') +
+      '<div class="hm-stats"><div><b>' + bn(DK.books.length) + '</b><span>বই</span></div><div><b>' + bn(nCh) + '</b><span>অধ্যায় পড়া যাচ্ছে</span></div><div><b>ফ্রি</b><span>সবার জন্য</span></div></div></section>';
+    if (c) {
+      var bs = clsBooks(c, me.g).sort(function (x, y) { return (GRP[y.id] ? 1 : 0) - (GRP[x.id] ? 1 : 0); });
+      h += '<h2 class="hm-pick">তোমার বইগুলো</h2>' + (bs.length ? '<div class="hm-books">' + bs.map(subjCard).join('') + '</div>' : soonBox(c.t));
+      h += '<h2 class="hm-pick">অন্য শ্রেণি</h2>';
+    } else h += '<h2 class="hm-pick">তোমার শ্রেণি বেছে নাও</h2>';
+    setView(h + clsPicker());
   }
-  function level(lv) {
-    crumb.textContent = lv;
-    var bs = DK.books.filter(function (b) { return b.lvl === lv; });
-    setView('<section class="lv-head ' + LV[lv].tone + '"><a class="lv-back" href="#home">← হোম</a><span class="lv-big">' + lv + '</span><p>' + LV[lv].sub + ' · ব্যবসায় শিক্ষা</p></section><div class="hm-books">' + bs.map(subjCard).join('') + '</div>', lv);
+  function classPage(k, g) {
+    var c = findCls(k); if (!c) return home();
+    var me = store('me') || {};
+    if (!c.grp) g = null; else if (!g) g = me.c === k && me.g ? me.g : 'com';
+    store('me', { c: k, g: c.grp ? g : null });
+    crumb.textContent = c.t;
+    var h = '<section class="lv-head lv-ssc"><a class="lv-back" href="#home">← হোম</a><span class="lv-big">' + c.t + '</span><p>' + c.st + '</p></section>';
+    if (c.grp) h += '<div class="gp-tabs">' + GRPS.map(function (x) {
+      var n = x.k === 'com' ? clsBooks(c).filter(function (b) { return !GRP[b.id]; }).length : clsBooks(c).filter(function (b) { return GRP[b.id] === x.k; }).length;
+      return '<a class="gp' + (x.k === g ? ' on' : '') + (n ? '' : ' off') + '" href="#c-' + k + '-' + x.k + '">' + x.t + (n ? '' : ' <i>শীঘ্রই</i>') + '</a>';
+    }).join('') + '</div>';
+    var bs = clsBooks(c, g === 'com' ? null : g);
+    if (c.grp && g === 'com') bs = bs.filter(function (b) { return !GRP[b.id]; });
+    bs.sort(function (x, y) { return (GRP[y.id] ? 1 : 0) - (GRP[x.id] ? 1 : 0); });
+    var gb = c.grp && g !== 'com' ? bs.filter(function (b) { return GRP[b.id] === g; }) : bs;
+    h += gb.length ? '<div class="hm-books">' + bs.map(subjCard).join('') + '</div>' : soonBox(c.t + (c.grp && g !== 'com' ? ' (' + GRPS.filter(function (x) { return x.k === g; })[0].t + ')' : ''));
+    setView(h, c.t);
   }
+  function level(lv) { classPage(lv === 'HSC' ? '11' : '9'); }
 
   function book(b) {
     crumb.textContent = b.t;
@@ -167,6 +211,7 @@
     if (l.html) h += '<div class="sub">💡 সহজ ব্যাখ্যা ও নোট</div><div class="content">' + l.html + '</div>';
     h += pager(b, d, 'l' + k) + '</div>';
     setView(h, 'পাঠ ' + bn(k) + ': ' + l.t);
+    markSeen(b, d, 'l' + k, 'অধ্যায় ' + bn(d.num) + ' · পাঠ ' + bn(k) + ': ' + l.t);
     enhance();
   }
 
@@ -187,6 +232,7 @@
     }
     h += pager(b, d, q.id) + '</div>';
     setView(h, q.t);
+    markSeen(b, d, q.id, 'অধ্যায় ' + bn(d.num) + ' · ' + q.t.replace(/<[^>]+>/g, ''));
     enhance();
     if (q.quiz) bindQuiz(b, d, q);
   }
@@ -266,6 +312,7 @@
     if (DK.timer) { clearInterval(DK.timer); DK.timer = null; }
     var p = (location.hash || '').replace(/^#/, '').split('-').filter(Boolean);
     if (p[0] === 'lvl' && (p[1] === 'SSC' || p[1] === 'HSC')) return level(p[1]);
+    if (p[0] === 'c') return classPage(p[1], p[2]);
     var b = p[0] && findBook(p[0]);
     if (!b || b.soon) return home();
     if (!p[1]) return book(b);
@@ -397,6 +444,9 @@
     s.onerror = function () { app.innerHTML = '<div class="card">পাতাটি লোড করা যায়নি।</div>'; };
     document.head.appendChild(s);
   }
+  function theme(t) { document.documentElement.setAttribute('data-theme', t); store('theme', t); var b = $('#themeBtn'); if (b) b.textContent = t === 'dark' ? '☀️' : '🌙'; }
+  theme(store('theme') || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  if ($('#themeBtn')) $('#themeBtn').onclick = function () { theme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); };
   window.addEventListener('hashchange', route);
   sendLead(store('user'));
   route();
