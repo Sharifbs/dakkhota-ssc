@@ -37,6 +37,28 @@ DK.books = [
     ]
   },
   {
+    id: 'eft', lvl: 'SSC', t: 'English For Today', en: 'English 1st Paper', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
+    cover: 'img/eft/book/p001.webp', contents: 'img/eft/book/p005.webp',
+    chapters: [
+      { n: 1, t: 'Unit 1: Sense of Self', ready: true },
+      { n: 2, t: 'Unit 2: Climate Change', ready: false },
+      { n: 3, t: 'Unit 3: Pastimes', ready: false },
+      { n: 4, t: 'Unit 4: Events and Festivals', ready: false },
+      { n: 5, t: 'Unit 5: Problems Around Us', ready: false },
+      { n: 6, t: 'Unit 6: Our Neighbours', ready: false },
+      { n: 7, t: 'Unit 7: People Who Stand Out', ready: false },
+      { n: 8, t: 'Unit 8: World Heritage', ready: false },
+      { n: 9, t: 'Unit 9: Unconventional Jobs', ready: false },
+      { n: 10, t: 'Unit 10: Dreams', ready: false },
+      { n: 11, t: 'Unit 11: Reading from English Literature', ready: false },
+      { n: 12, t: 'Unit 12: Roots', ready: false },
+      { n: 13, t: 'Unit 13: Loneliness', ready: false },
+      { n: 14, t: 'Unit 14: Renewable Energy', ready: false },
+      { n: 15, t: 'Unit 15: Media and Modes of E-communication', ready: false },
+      { n: 16, t: 'Unit 16: Graffiti', ready: false }
+    ]
+  },
+  {
     id: 'ent', lvl: 'SSC', t: 'ব্যবসায় উদ্যোগ', en: 'Business Entrepreneurship', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
     cover: 'img/ent/book/p001.webp', contents: 'img/ent/book/p005.webp',
     chapters: [
