@@ -60,6 +60,7 @@
     });
     return loaded[key];
   }
+  function chw(b) { return b.lvl === 'ALL' ? 'ইউনিট ' : 'অধ্যায় '; }
   function findBook(id) { return DK.books.filter(function (b) { return b.id === id; })[0]; }
 
   function band(t, sub) { return '<div class="band"><h1>' + t + '</h1>' + (sub ? '<p>' + sub + '</p>' : '') + '</div>'; }
@@ -184,7 +185,7 @@
   }
 
   function chapter(b, d) {
-    crumb.textContent = b.t + ' · অধ্যায় ' + bn(d.num);
+    crumb.textContent = b.t + ' · ' + chw(b) + bn(d.num);
     var base = '#' + b.id + '-' + d.num + '-';
     var h = band('অধ্যায় ' + bn(d.num) + ': ' + d.title, d.en);
     h += '<div class="grid2"><div class="card"><div class="ct">📘 পাঠ ও সহজ ব্যাখ্যা</div><div class="links">' +
@@ -206,8 +207,8 @@
 
   function lesson(b, d, k) {
     var l = d.lessons[k - 1];
-    crumb.textContent = b.t + ' · অধ্যায় ' + bn(d.num);
-    var h = band(b.t + ' · অধ্যায় ' + bn(d.num), d.title);
+    crumb.textContent = b.t + ' · ' + chw(b) + bn(d.num);
+    var h = band(b.t + ' · ' + chw(b) + bn(d.num), d.title);
     h += '<div class="card lesson"><div class="ct"><span class="ic">📘</span>পাঠ ' + bn(k) + ': ' + l.t + '</div>';
     h += l.pages.map(function (p) { return '<img class="pageimg" loading="lazy" src="img/' + b.id + '/book/' + p + '.webp" alt="পাঠ্যবইয়ের পাতা">'; }).join('');
     if (l.pages.length) h += '<div class="zoomhint">বইয়ের পাতায় চাপ দিলে বড় করে পড়া যাবে</div>';
@@ -221,8 +222,8 @@
   }
 
   function qset(b, d, q) {
-    crumb.textContent = b.t + ' · অধ্যায় ' + bn(d.num);
-    var h = band(b.t + ' · অধ্যায় ' + bn(d.num), d.title);
+    crumb.textContent = b.t + ' · ' + chw(b) + bn(d.num);
+    var h = band(b.t + ' · ' + chw(b) + bn(d.num), d.title);
     h += '<div class="card lesson"><div class="ct"><span class="ic">📝</span>' + q.t + '</div>';
     if (q.quiz) h += quizHTML(b, d, q);
     else if (q.images && q.images.length) {
