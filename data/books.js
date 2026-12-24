@@ -17,7 +17,25 @@ DK.books = [
       { n: 12, t: 'পারিবারিক ও আত্মকর্মসংস্থানমূলক উদ্যোগের হিসাব', ready: true }
     ]
   },
-  { id: 'fin', lvl: 'SSC', t: 'ফিন্যান্স ও ব্যাংকিং', en: 'Finance & Banking', cls: 'নবম-দশম শ্রেণি', soon: true },
+  {
+    id: 'fin', lvl: 'SSC', t: 'ফিন্যান্স ও ব্যাংকিং', en: 'Finance & Banking', cls: 'নবম-দশম শ্রেণি · NCTB',
+    cover: 'img/fin/book/p001.webp', contents: 'img/fin/book/p005.webp',
+    chapters: [
+      { n: 1, t: 'অর্থায়ন ও ব্যবসায় অর্থায়ন', ready: true },
+      { n: 2, t: 'অর্থায়নের উৎস', ready: false },
+      { n: 3, t: 'অর্থের সময়মূল্য', ready: false },
+      { n: 4, t: 'ঝুঁকি ও অনিশ্চয়তা', ready: false },
+      { n: 5, t: 'মূলধন আয়-ব্যয় প্রাক্কলন', ready: false },
+      { n: 6, t: 'মূলধন ব্যয়', ready: false },
+      { n: 7, t: 'শেয়ার, বন্ড ও ডিবেঞ্চার', ready: false },
+      { n: 8, t: 'মুদ্রা, ব্যাংক ও ব্যাংকিং', ready: false },
+      { n: 9, t: 'ব্যাংকিং ব্যবস্থা ও তার ধরন', ready: false },
+      { n: 10, t: 'বাণিজ্যিক ব্যাংক ও তার পরিচিতি', ready: false },
+      { n: 11, t: 'ব্যাংকের আমানত', ready: false },
+      { n: 12, t: 'ব্যাংক ও গ্রাহক', ready: false },
+      { n: 13, t: 'কেন্দ্রীয় ব্যাংক', ready: false }
+    ]
+  },
   {
     id: 'ent', lvl: 'SSC', t: 'ব্যবসায় উদ্যোগ', en: 'Business Entrepreneurship', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
     cover: 'img/ent/book/p001.webp', contents: 'img/ent/book/p005.webp',
