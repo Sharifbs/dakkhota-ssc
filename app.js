@@ -309,10 +309,11 @@
     var canSay = 'speechSynthesis' in window;
     $$('.content .say').forEach(function (el) {
       if (!canSay || el.dataset.sv) return; el.dataset.sv = 1;
+      var txt = el.textContent.replace(/[\u2700-\u27BF\u{1F000}-\u{1FAFF}✗✓]/gu, '').replace(/\s+/g, ' ').trim();
       var bt = document.createElement('button'); bt.className = 'saybtn'; bt.type = 'button'; bt.title = 'শোনো'; bt.textContent = '🔊';
       bt.onclick = function () {
         speechSynthesis.cancel();
-        var u = new SpeechSynthesisUtterance(el.textContent.replace(/[✗✓]/g, '')); u.lang = 'en-US'; u.rate = +(store('rate') || 0.9);
+        var u = new SpeechSynthesisUtterance(txt); u.lang = 'en-US'; u.rate = +(store('rate') || 0.9);
         var v = speechSynthesis.getVoices().filter(function (x) { return /^en(-|_)(US|GB)/.test(x.lang); })[0]; if (v) u.voice = v;
         speechSynthesis.speak(u);
       };
