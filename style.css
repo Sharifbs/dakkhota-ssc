@@ -475,3 +475,36 @@ table.ws tr:last-child td{border-top:2px solid #1B2F6E}
 .rec audio{margin-top:8px;width:100%}
 .lvl-badge{display:inline-block;font-size:12px;font-weight:700;border-radius:8px;padding:2px 10px;margin-bottom:6px;color:#fff}
 .lvl-b{background:#17A398}.lvl-i{background:#2f5bd0}.lvl-a{background:#7e22ce}
+/* ---------- dark mode v2: full coverage ---------- */
+[data-theme=dark]{--navy-t:#9fb4ff;--d1:#0b1222;--d2:#131d36;--d3:#1a2644;--bd:#2a3758}
+[data-theme=dark] .box.tip,[data-theme=dark] .qz,[data-theme=dark] .sol,[data-theme=dark] .solcq,[data-theme=dark] .doc,[data-theme=dark] .book,[data-theme=dark] .btn.alt,[data-theme=dark] .gate-box,[data-theme=dark] .iosHint,[data-theme=dark] table.ws td:first-child,[data-theme=dark] .pager a,[data-theme=dark] .pager span,[data-theme=dark] .cq{background:var(--d2);border-color:var(--bd);color:var(--ink)}
+[data-theme=dark] .qz .op{background:var(--d3);border-color:var(--bd);color:var(--ink)}
+[data-theme=dark] .qz .op .l{background:#24335a;color:#dfe6ff}
+[data-theme=dark] .qz .op.sel{background:#22336a;border-color:#5b7cff}
+[data-theme=dark] .qz .op.ok{background:#11392a;border-color:#2ecc71;color:#d7ffe8}
+[data-theme=dark] .qz .op.bad{background:#3d1818;border-color:#e05555;color:#ffdada}
+[data-theme=dark] .qz .op.ok .l{background:#1e9e58;color:#fff}[data-theme=dark] .qz .op.bad .l{background:#d64545;color:#fff}
+[data-theme=dark] tr:nth-child(even) td{background:#16213d}
+[data-theme=dark] td{color:var(--ink)}
+[data-theme=dark] .lnk.off{background:#10182d;color:#6f7a93}
+[data-theme=dark] .lnk:hover,[data-theme=dark] .pager a:hover{background:#163a3a}
+[data-theme=dark] .sol .sa,[data-theme=dark] .eqchk{background:#11392a;color:#d7ffe8}
+[data-theme=dark] .stem,[data-theme=dark] .common{background:#3a3214;color:var(--ink)}
+[data-theme=dark] table.acc td.sub,[data-theme=dark] h2.lh,[data-theme=dark] .cq .stim{background:var(--navybg);color:#dfe6ff}
+[data-theme=dark] .box.def b,[data-theme=dark] .box .bt{color:#cfe0ff}
+[data-theme=dark] .box.rem .bt{color:#f5d867}
+[data-theme=dark] .box.ex .bt{color:#5fd6c9}
+[data-theme=dark] a{color:#7fd8cf}
+[data-theme=dark] .lnk,[data-theme=dark] .pager a{color:#dfe6ff}
+[data-theme=dark] .lnk .no{background:#24335a;color:#fff}
+[data-theme=dark] .hm-book h3,[data-theme=dark] .hm-meta{color:var(--ink)}
+[data-theme=dark] input,[data-theme=dark] textarea,[data-theme=dark] select{background:var(--d3);color:var(--ink);border-color:var(--bd)}
+[data-theme=dark] .rec{background:#2b2613;border-color:#6b5a1d}
+[data-theme=dark] .saybtn{background:#163a3a}
+[data-theme=dark] .ct{color:#dfe6ff;border-color:var(--bd)}
+[data-theme=dark] .sub{color:#7fd8cf}
+[data-theme=dark] .vocab th,[data-theme=dark] th{color:#fff}
+[data-theme=dark] .pageimg{background:#fff}
+[data-theme=dark] .qz .qq,[data-theme=dark] td:first-child,[data-theme=dark] .cards .c h4,[data-theme=dark] .qa .q,[data-theme=dark] .badge,[data-theme=dark] table.acc tr.st td,[data-theme=dark] .card>.ct,[data-theme=dark] .btn.alt,[data-theme=dark] .qimg .cap,[data-theme=dark] table.vocab td:first-child,[data-theme=dark] .sol .sq,[data-theme=dark] .solcq .sct,[data-theme=dark] .eqwrap .cap,[data-theme=dark] .doc .df,[data-theme=dark] .stim table.stl td:first-child,[data-theme=dark] .hero .herotitle,[data-theme=dark] .score .btn,[data-theme=dark] .gp{color:#dfe6ff}
+[data-theme=dark] .qz .qq .n{color:#5fd6c9}
+[data-theme=dark] th{background:#1f2d55}
