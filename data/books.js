@@ -60,6 +60,14 @@ DK.books = [
     ]
   },
   {
+    id: 'bsp', lvl: 'SSC', t: 'বাংলা সহপাঠ', en: 'Bangla Sohopath', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
+    cover: 'img/bsp/book/p001.webp', contents: 'img/bsp/book/p005.webp',
+    chapters: [
+      { n: 1, t: 'উপন্যাস: ১৯৭১', ready: true },
+      { n: 2, t: 'নাটক: বহিপীর', ready: false }
+    ]
+  },
+  {
     id: 'eft', lvl: 'SSC', t: 'English For Today', en: 'English 1st Paper', cls: 'নবম-দশম শ্রেণি · NCTB ২০২৬',
     cover: 'img/eft/book/p001.webp', contents: 'img/eft/book/p005.webp',
     chapters: [
