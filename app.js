@@ -128,7 +128,7 @@
     var me = store('me'), c = me && findCls(me.c), last = store('last');
     var nCh = DK.books.reduce(function (s, b) { return s + readyN(b); }, 0);
     var h = '<section class="hm-hero"><div class="hm-glow"></div>' +
-      '<div class="hm-brand"><span class="hm-logo"><img src="' + DK.icon + '" alt=""></span><div><div class="hm-name">Dakkhota</div><div class="hm-tag">দক্ষতা · ষষ্ঠ থেকে দ্বাদশ শ্রেণি</div></div></div>' +
+      '<div class="hm-brand"><span class="hm-logo"><img src="' + DK.icon + '" alt=""></span><div><div class="hm-name">Dakkhota</div><div class="hm-tag">দক্ষতা স্মার্ট লার্নিং</div></div></div>' +
       (c ? '<h1 class="hm-h1">তোমার শ্রেণি: <span>' + c.t + '</span></h1><p class="hm-sub">' + c.st + (me.g ? ' · ' + GRPS.filter(function (x) { return x.k === me.g; })[0].t : '') + ' · <a class="hm-chg" href="#c-' + c.k + '">শ্রেণি/বিভাগ বদলাও</a></p>'
          : '<h1 class="hm-h1">ষষ্ঠ থেকে দ্বাদশ শ্রেণির <span>ডিজিটাল পাঠশালা</span></h1><p class="hm-sub">পাঠ্যবইয়ের পাতা, অধ্যায়ভিত্তিক সহজ নোট, বোর্ড প্রশ্ন আর অনুশীলন। সম্পূর্ণ বিনামূল্যে।</p>') +
       (last ? '<a class="hm-last" href="' + last.h + '"><span>▶ যেখানে থেমেছিলে</span><b>' + esc(last.b) + '</b><small>' + esc(last.t) + '</small></a>' : '') +
