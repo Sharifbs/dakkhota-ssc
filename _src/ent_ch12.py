@@ -42,6 +42,7 @@ blocks=open(G+'cq.txt').read().strip().split('\n#')
 gcq=[]
 for b in blocks:
   ls=[x for x in b.lstrip('#').split('\n') if x.strip()]
+  if not ls: continue
   tag=ls[0];st=ls[1];qs=ls[2:6];ans=[x[1:] for x in ls[6:10]]
   gcq.append((st+f' <i>[{tag}]</i>',qs,ans))
 gsa=[]
