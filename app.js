@@ -123,6 +123,8 @@
     return '<div class="cl-grid">' + CLS.map(function (c) {
       var n = clsBooks(c).length;
       return '<a class="cl-card' + (n ? '' : ' off') + '" href="#c-' + c.k + '"><span class="cl-st">' + c.st + '</span><b>' + c.t + '</b><span class="cl-n">' + (n ? bn(n) + 'টি বই' : 'শীঘ্রই আসছে') + '</span></a>';
+    }).join('') + DK.books.filter(function (b) { return b.lvl === 'ALL'; }).map(function (b) {
+      return '<a class="cl-card cl-sp" href="#' + b.id + '"><span class="cl-st">⭐ বিশেষ কোর্স</span><b>' + b.t + '</b><span class="cl-n">' + bn(readyN(b)) + 'টি ইউনিট · সব শ্রেণির জন্য</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' + ICON[b.id] + '</svg></a>';
     }).join('') + '</div>';
   }
   function home() {
@@ -140,8 +142,6 @@
       h += '<h2 class="hm-pick">তোমার বইগুলো</h2>' + (bs.length ? '<div class="hm-books">' + bs.map(subjCard).join('') + '</div>' : soonBox(c.t));
       h += '<h2 class="hm-pick">অন্য শ্রেণি</h2>';
     } else h += '<h2 class="hm-pick">তোমার শ্রেণি বেছে নাও</h2>';
-    var sp = DK.books.filter(function (b) { return b.lvl === 'ALL'; });
-    if (sp.length) h = h.replace('<h2 class="hm-pick">' + (c ? 'অন্য শ্রেণি' : 'তোমার শ্রেণি বেছে নাও'), '<h2 class="hm-pick">⭐ বিশেষ কোর্স</h2><div class="hm-books">' + sp.map(subjCard).join('') + '</div><h2 class="hm-pick">' + (c ? 'অন্য শ্রেণি' : 'তোমার শ্রেণি বেছে নাও'));
     setView(h + clsPicker());
   }
   function classPage(k, g) {
@@ -161,7 +161,7 @@
     var gb = c.grp && g !== 'com' ? bs.filter(function (b) { return GRP[b.id] === g; }) : bs;
     h += gb.length ? '<div class="hm-books">' + bs.map(subjCard).join('') + '</div>' : soonBox(c.t + (c.grp && g !== 'com' ? ' (' + GRPS.filter(function (x) { return x.k === g; })[0].t + ')' : ''));
     var sp2 = DK.books.filter(function (b) { return b.lvl === 'ALL'; });
-    if (sp2.length) h += '<h2 class="hm-pick">⭐ বিশেষ কোর্স</h2><div class="hm-books">' + sp2.map(subjCard).join('') + '</div>';
+    if (sp2.length) h += '<h2 class="hm-pick">বিশেষ কোর্স</h2><div class="cl-grid">' + sp2.map(function (b) { return '<a class="cl-card cl-sp" href="#' + b.id + '"><span class="cl-st">⭐ বিশেষ কোর্স</span><b>' + b.t + '</b><span class="cl-n">' + bn(readyN(b)) + 'টি ইউনিট · সব শ্রেণির জন্য</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' + ICON[b.id] + '</svg></a>'; }).join('') + '</div>';
     setView(h, c.t);
   }
   function level(lv) { classPage(lv === 'HSC' ? '11' : '9'); }

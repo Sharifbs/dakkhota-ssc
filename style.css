@@ -453,3 +453,14 @@ table.ws tr:last-child td{border-top:2px solid #1B2F6E}
 [data-theme=dark] footer{color:var(--muted)}
 .lv-head .lv-back{display:block;margin-bottom:6px;font-size:14px}
 [data-theme=dark] .hm-bar{background:#24304f}
+/* class grid sizing v2 */
+.cl-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:640px){.cl-grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.cl-card{min-height:128px;padding:20px 18px;justify-content:center}
+.cl-card b{font-size:21px}
+.cl-sp{color:#fff;border:none;background:radial-gradient(90% 120% at 90% 0%,rgba(255,255,255,.22),transparent 55%),linear-gradient(135deg,#6b21a8,#a855f7)}
+.cl-sp:before{display:none}
+.cl-sp b{color:#fff!important}.cl-sp .cl-st{color:#F5C518}.cl-sp .cl-n{color:#efe3ff}
+.cl-sp svg{position:absolute;right:14px;bottom:12px;width:44px;height:44px;opacity:.35}
+.cl-sp b{font-family:"Hind Siliguri",system-ui,sans-serif;font-weight:700;letter-spacing:.2px}
+@media(max-width:640px){.cl-card b{font-size:18px}.cl-card{min-height:118px;padding:16px 14px}}
