@@ -138,7 +138,7 @@
       (last ? '<a class="hm-last" href="' + last.h + '"><span>▶ যেখানে থেমেছিলে</span><b>' + esc(last.b) + '</b><small>' + esc(last.t) + '</small></a>' : '') +
       '<div class="hm-stats"><div><b>' + bn(DK.books.length) + '</b><span>বই</span></div><div><b>' + bn(nCh) + '</b><span>অধ্যায় পড়া যাচ্ছে</span></div><div><b>ফ্রি</b><span>সবার জন্য</span></div></div></section>';
     if (c) {
-      var bs = clsBooks(c, me.g).sort(function (x, y) { return (GRP[y.id] ? 1 : 0) - (GRP[x.id] ? 1 : 0); });
+      var bs = clsBooks(c, me.g === 'com' ? null : me.g).sort(function (x, y) { return (GRP[y.id] ? 1 : 0) - (GRP[x.id] ? 1 : 0); });
       h += '<h2 class="hm-pick">তোমার বইগুলো</h2>' + (bs.length ? '<div class="hm-books">' + bs.map(subjCard).join('') + '</div>' : soonBox(c.t));
       h += '<h2 class="hm-pick">অন্য শ্রেণি</h2>';
     } else h += '<h2 class="hm-pick">তোমার শ্রেণি বেছে নাও</h2>';

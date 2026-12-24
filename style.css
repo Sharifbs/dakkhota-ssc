@@ -508,3 +508,8 @@ table.ws tr:last-child td{border-top:2px solid #1B2F6E}
 [data-theme=dark] .qz .qq,[data-theme=dark] td:first-child,[data-theme=dark] .cards .c h4,[data-theme=dark] .qa .q,[data-theme=dark] .badge,[data-theme=dark] table.acc tr.st td,[data-theme=dark] .card>.ct,[data-theme=dark] .btn.alt,[data-theme=dark] .qimg .cap,[data-theme=dark] table.vocab td:first-child,[data-theme=dark] .sol .sq,[data-theme=dark] .solcq .sct,[data-theme=dark] .eqwrap .cap,[data-theme=dark] .doc .df,[data-theme=dark] .stim table.stl td:first-child,[data-theme=dark] .hero .herotitle,[data-theme=dark] .score .btn,[data-theme=dark] .gp{color:#dfe6ff}
 [data-theme=dark] .qz .qq .n{color:#5fd6c9}
 [data-theme=dark] th{background:#1f2d55}
+.cl-card.off{opacity:1;background:#f7f8fb}
+.cl-card.off b{color:#1B2F6E}
+.cl-card.off .cl-st{color:#0f7f76}
+.cl-card.off .cl-n{color:#9a6b00;font-weight:700}
+[data-theme=dark] .cl-card.off{background:#111a31}[data-theme=dark] .cl-card.off b{color:#dfe6ff}[data-theme=dark] .cl-card.off .cl-n{color:#f5c518}
