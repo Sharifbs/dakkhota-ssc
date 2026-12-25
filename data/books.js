@@ -203,9 +203,9 @@ DK.books = [
       { n: 44, t: 'অনুচ্ছেদ', ready: true },
       { n: 45, t: 'সারাংশ ও সারমর্ম', ready: true },
       { n: 46, t: 'ভাব-সম্প্রসারণ', ready: true },
-      { n: 47, t: 'চিঠিপত্র', ready: false },
-      { n: 48, t: 'সংবাদ প্রতিবেদন', ready: false },
-      { n: 49, t: 'প্রবন্ধ', ready: false }
+      { n: 47, t: 'চিঠিপত্র', ready: true },
+      { n: 48, t: 'সংবাদ প্রতিবেদন', ready: true },
+      { n: 49, t: 'প্রবন্ধ', ready: true }
     ]
   },
   {
