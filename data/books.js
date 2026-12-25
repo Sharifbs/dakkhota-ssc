@@ -81,11 +81,11 @@ DK.books = [
   {
     id: 'c8isl', lvl: 'C8', t: 'ইসলাম শিক্ষা', en: 'Islam & Moral Education', cls: 'অষ্টম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'আকাইদ', ready: false },
-      { n: 2, t: 'ইবাদত', ready: false },
-      { n: 3, t: 'কুরআন ও হাদিস শিক্ষা', ready: false },
-      { n: 4, t: 'আখলাক', ready: false },
-      { n: 5, t: 'আদর্শ জীবনচরিত', ready: false }
+      { n: 1, t: 'আকাইদ', ready: true },
+      { n: 2, t: 'ইবাদত', ready: true },
+      { n: 3, t: 'কুরআন ও হাদিস শিক্ষা', ready: true },
+      { n: 4, t: 'আখলাক', ready: true },
+      { n: 5, t: 'আদর্শ জীবনচরিত', ready: true }
     ]
   },
   {
@@ -145,22 +145,22 @@ DK.books = [
   {
     id: 'c8ict', lvl: 'C8', t: 'তথ্য ও যোগাযোগ প্রযুক্তি', en: 'ICT', cls: 'অষ্টম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'তথ্য ও যোগাযোগ প্রযুক্তির গুরুত্ব', ready: false },
-      { n: 2, t: 'কম্পিউটার নেটওয়ার্ক', ready: false },
-      { n: 3, t: 'তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ও নৈতিক ব্যবহার', ready: false },
-      { n: 4, t: 'স্প্রেডশিটের ব্যবহার', ready: false },
-      { n: 5, t: 'শিক্ষা ও দৈনন্দিন জীবনে ইন্টারনেটের ব্যবহার', ready: false }
+      { n: 1, t: 'তথ্য ও যোগাযোগ প্রযুক্তির গুরুত্ব', ready: true },
+      { n: 2, t: 'কম্পিউটার নেটওয়ার্ক', ready: true },
+      { n: 3, t: 'তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ও নৈতিক ব্যবহার', ready: true },
+      { n: 4, t: 'স্প্রেডশিটের ব্যবহার', ready: true },
+      { n: 5, t: 'শিক্ষা ও দৈনন্দিন জীবনে ইন্টারনেটের ব্যবহার', ready: true }
     ]
   },
   {
     id: 'c8agr', lvl: 'C8', t: 'কৃষিশিক্ষা', en: 'Agriculture Studies', cls: 'অষ্টম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'বাংলাদেশের কৃষি ও আন্তর্জাতিক প্রেক্ষাপট', ready: false },
-      { n: 2, t: 'কৃষিপ্রযুক্তি', ready: false },
-      { n: 3, t: 'কৃষি উপকরণ', ready: false },
-      { n: 4, t: 'কৃষি ও জলবায়ু', ready: false },
-      { n: 5, t: 'কৃষিজ উৎপাদন', ready: false },
-      { n: 6, t: 'বনায়ন', ready: false }
+      { n: 1, t: 'বাংলাদেশের কৃষি ও আন্তর্জাতিক প্রেক্ষাপট', ready: true },
+      { n: 2, t: 'কৃষিপ্রযুক্তি', ready: true },
+      { n: 3, t: 'কৃষি উপকরণ', ready: true },
+      { n: 4, t: 'কৃষি ও জলবায়ু', ready: true },
+      { n: 5, t: 'কৃষিজ উৎপাদন', ready: true },
+      { n: 6, t: 'বনায়ন', ready: true }
     ]
   },
   {
