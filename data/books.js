@@ -41,21 +41,21 @@ DK.books = [
   {
     id: 'c7bgr', lvl: 'C7', t: 'বাংলা ব্যাকরণ ও নির্মিতি', en: 'Bangla 2nd Paper', cls: 'সপ্তম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'ভাষা', ready: false },
-      { n: 2, t: 'ব্যাকরণ', ready: false },
-      { n: 3, t: 'ধ্বনি ও বর্ণ', ready: false },
-      { n: 4, t: 'সন্ধি', ready: false },
-      { n: 5, t: 'শব্দ ও পদ', ready: false },
-      { n: 6, t: 'শব্দগঠন', ready: false },
-      { n: 7, t: 'বাক্য', ready: false },
-      { n: 8, t: 'বিরামচিহ্ন', ready: false },
-      { n: 9, t: 'বানান', ready: false },
-      { n: 10, t: 'শব্দার্থ', ready: false },
-      { n: 11, t: 'রচনা', ready: false },
-      { n: 12, t: 'অনুবাদ', ready: false },
-      { n: 13, t: 'সারমর্ম/সারাংশ', ready: false },
-      { n: 14, t: 'ভাবসম্প্রসারণ', ready: false },
-      { n: 15, t: 'আবেদনপত্র ও চিঠি', ready: false }
+      { n: 1, t: 'ভাষা', ready: true },
+      { n: 2, t: 'ব্যাকরণ', ready: true },
+      { n: 3, t: 'ধ্বনি ও বর্ণ', ready: true },
+      { n: 4, t: 'সন্ধি', ready: true },
+      { n: 5, t: 'শব্দ ও পদ', ready: true },
+      { n: 6, t: 'শব্দগঠন', ready: true },
+      { n: 7, t: 'বাক্য', ready: true },
+      { n: 8, t: 'বিরামচিহ্ন', ready: true },
+      { n: 9, t: 'বানান', ready: true },
+      { n: 10, t: 'শব্দার্থ', ready: true },
+      { n: 11, t: 'রচনা', ready: true },
+      { n: 12, t: 'অনুবাদ', ready: true },
+      { n: 13, t: 'সারমর্ম/সারাংশ', ready: true },
+      { n: 14, t: 'ভাবসম্প্রসারণ', ready: true },
+      { n: 15, t: 'আবেদনপত্র ও চিঠি', ready: true }
     ]
   },
   {
