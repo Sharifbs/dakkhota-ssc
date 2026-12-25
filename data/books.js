@@ -243,8 +243,8 @@ DK.books = [
     cover: 'img/egc/book/p001.webp', contents: 'img/egc/book/p005.webp',
     chapters: [
       { n: 1, t: 'Unit 1: The Noun', ready: true },
-      { n: 2, t: 'Unit 2: Pronouns and Possessives', ready: false },
-      { n: 3, t: 'Unit 3: Adjectives', ready: false },
+      { n: 2, t: 'Unit 2: Pronouns and Possessives', ready: true },
+      { n: 3, t: 'Unit 3: Adjectives', ready: true },
       { n: 4, t: 'Unit 4: Verbs and Tenses', ready: false },
       { n: 5, t: 'Unit 5: Verbs: Modals', ready: false },
       { n: 6, t: 'Unit 6: Kinds of Verbs', ready: false },
