@@ -1,5 +1,172 @@
 DK.books = [
   {
+    id: 'c7mat', lvl: 'C7', t: 'গণিত', en: 'Mathematics', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'মূলদ ও অমূলদ সংখ্যা', ready: true },
+      { n: 2, t: 'সমানুপাত ও লাভ-ক্ষতি', ready: true },
+      { n: 3, t: 'পরিমাপ', ready: true },
+      { n: 4, t: 'বীজগণিতীয় রাশির গুণ ও ভাগ', ready: true },
+      { n: 5, t: 'বীজগণিতীয় সূত্রাবলি ও প্রয়োগ', ready: true },
+      { n: 6, t: 'বীজগণিতীয় ভগ্নাংশ', ready: true },
+      { n: 7, t: 'সরল সমীকরণ', ready: true },
+      { n: 8, t: 'সমান্তরাল সরলরেখা', ready: true },
+      { n: 9, t: 'ত্রিভুজ', ready: true },
+      { n: 10, t: 'সর্বসমতা ও সদৃশতা', ready: true },
+      { n: 11, t: 'তথ্য ও উপাত্ত', ready: true }
+    ]
+  },
+  {
+    id: 'c7sap', lvl: 'C7', t: 'সপ্তবর্ণা', en: 'Bangla 1st Paper', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'কাবুলিওয়ালা', ready: false },
+      { n: 2, t: 'লখার একুশে', ready: false },
+      { n: 3, t: 'মরু-ভাস্কর', ready: false },
+      { n: 4, t: 'শব্দ থেকে কবিতা', ready: false },
+      { n: 5, t: 'পাখি', ready: false },
+      { n: 6, t: 'পিতৃপুরুষের গল্প', ready: false },
+      { n: 7, t: 'ছবির রং', ready: false },
+      { n: 8, t: 'সেই ছেলেটি', ready: false },
+      { n: 9, t: 'বহু জাতিসত্তার দেশ- বাংলাদেশ', ready: false },
+      { n: 10, t: 'নতুন দেশ', ready: false },
+      { n: 11, t: 'কুলি-মজুর', ready: false },
+      { n: 12, t: 'আমার বাড়ি', ready: false },
+      { n: 13, t: 'শ্রাবণে', ready: false },
+      { n: 14, t: 'গরিবের মা-জননী', ready: false },
+      { n: 15, t: 'সাম্য', ready: false },
+      { n: 16, t: 'মেলা', ready: false },
+      { n: 17, t: 'এই অক্ষরে', ready: false },
+      { n: 18, t: 'সিঁথি', ready: false }
+    ]
+  },
+  {
+    id: 'c7bgr', lvl: 'C7', t: 'বাংলা ব্যাকরণ ও নির্মিতি', en: 'Bangla 2nd Paper', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'ভাষা', ready: false },
+      { n: 2, t: 'ব্যাকরণ', ready: false },
+      { n: 3, t: 'ধ্বনি ও বর্ণ', ready: false },
+      { n: 4, t: 'সন্ধি', ready: false },
+      { n: 5, t: 'শব্দ ও পদ', ready: false },
+      { n: 6, t: 'শব্দগঠন', ready: false },
+      { n: 7, t: 'বাক্য', ready: false },
+      { n: 8, t: 'বিরামচিহ্ন', ready: false },
+      { n: 9, t: 'বানান', ready: false },
+      { n: 10, t: 'শব্দার্থ', ready: false },
+      { n: 11, t: 'রচনা', ready: false },
+      { n: 12, t: 'অনুবাদ', ready: false },
+      { n: 13, t: 'সারমর্ম/সারাংশ', ready: false },
+      { n: 14, t: 'ভাবসম্প্রসারণ', ready: false },
+      { n: 15, t: 'আবেদনপত্র ও চিঠি', ready: false }
+    ]
+  },
+  {
+    id: 'c7anp', lvl: 'C7', t: 'আনন্দপাঠ', en: 'Bangla Rapid Reader', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'তোতা-কাহিনি', ready: false },
+      { n: 2, t: 'জিদ', ready: false },
+      { n: 3, t: 'খুদে গোয়েন্দার অভিযান', ready: false },
+      { n: 4, t: 'দীক্ষা', ready: false },
+      { n: 5, t: 'পদ্য লেখার জোরে', ready: false },
+      { n: 6, t: 'কোকিল', ready: false },
+      { n: 7, t: 'কিং লিয়ার', ready: false },
+      { n: 8, t: 'যুদ্ধক্ষেত্রে পিতাপুত্র', ready: false },
+      { n: 9, t: 'জাগো সুন্দর', ready: false }
+    ]
+  },
+  {
+    id: 'c7eng', lvl: 'C7', t: 'English For Today', en: 'English 1st Paper', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'Attention, Please', ready: false },
+      { n: 2, t: 'My Study Guide', ready: false },
+      { n: 3, t: 'What are Friends for?', ready: false },
+      { n: 4, t: 'People Who Make a Difference', ready: false },
+      { n: 5, t: 'Great Women to Remember', ready: false },
+      { n: 6, t: 'Leisure', ready: false },
+      { n: 7, t: 'Games and Sports', ready: false },
+      { n: 8, t: 'Likes and Dislikes', ready: false },
+      { n: 9, t: 'Climate Change', ready: false }
+    ]
+  },
+  {
+    id: 'c7egr', lvl: 'C7', t: 'English Grammar and Composition', en: 'English 2nd Paper', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'Parts of Speech', ready: false },
+      { n: 2, t: 'Modals', ready: false },
+      { n: 3, t: 'The Tense', ready: false },
+      { n: 4, t: 'Forms of Verbs', ready: false },
+      { n: 5, t: 'More about Adjectives', ready: false },
+      { n: 6, t: 'More about Adverbs', ready: false },
+      { n: 7, t: 'More about Prepositions', ready: false },
+      { n: 8, t: 'Linking Words', ready: false },
+      { n: 9, t: 'Introducing Articles', ready: false },
+      { n: 10, t: 'Possessives', ready: false },
+      { n: 11, t: 'The Sentence', ready: false },
+      { n: 12, t: 'Introductory There', ready: false },
+      { n: 13, t: 'There isn\'t / There aren\'t', ready: false },
+      { n: 14, t: 'Infinitives, Gerunds and Participles', ready: false },
+      { n: 15, t: 'Capitalization and Punctuation', ready: false },
+      { n: 16, t: 'Direct Speech and Indirect Speech', ready: false },
+      { n: 17, t: 'Voice', ready: false },
+      { n: 18, t: 'Writing Paragraphs', ready: false },
+      { n: 19, t: 'Letter Writing', ready: false }
+    ]
+  },
+  {
+    id: 'c7sci', lvl: 'C7', t: 'বিজ্ঞান', en: 'Science', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'নিম্নশ্রেণির জীব', ready: false },
+      { n: 2, t: 'উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন', ready: false },
+      { n: 3, t: 'উদ্ভিদের বাহ্যিক বৈশিষ্ট্য', ready: false },
+      { n: 4, t: 'শ্বসন', ready: false },
+      { n: 5, t: 'পরিপাকতন্ত্র এবং রক্ত সংবহনতন্ত্র', ready: false },
+      { n: 6, t: 'পদার্থের গঠন', ready: false },
+      { n: 7, t: 'শক্তির ব্যবহার', ready: false },
+      { n: 8, t: 'শব্দের কথা', ready: false },
+      { n: 9, t: 'তাপ ও তাপমাত্রা', ready: false },
+      { n: 10, t: 'বিদ্যুৎ ও চুম্বকের ঘটনা', ready: false },
+      { n: 11, t: 'পারিপার্শ্বিক পরিবর্তন ও বিভিন্ন ঘটনা', ready: false },
+      { n: 12, t: 'সৌরজগৎ ও আমাদের পৃথিবী', ready: false },
+      { n: 13, t: 'প্রাকৃতিক পরিবেশ এবং দূষণ', ready: false },
+      { n: 14, t: 'জলবায়ু পরিবর্তন', ready: false }
+    ]
+  },
+  {
+    id: 'c7bgs', lvl: 'C7', t: 'বাংলাদেশ ও বিশ্বপরিচয়', en: 'Bangladesh & Global Studies', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'বাংলাদেশের মুক্তিসংগ্রাম ও গণআন্দোলন', ready: false },
+      { n: 2, t: 'বাংলাদেশের সংস্কৃতি ও সাংস্কৃতিক বৈচিত্র্য', ready: false },
+      { n: 3, t: 'পরিবারে শিশুর বেড়ে ওঠা', ready: false },
+      { n: 4, t: 'বাংলাদেশের অর্থনীতি', ready: false },
+      { n: 5, t: 'বাংলাদেশ ও বাংলাদেশের নাগরিক', ready: false },
+      { n: 6, t: 'বাংলাদেশের জলবায়ু', ready: false },
+      { n: 7, t: 'বাংলাদেশের জনসংখ্যা পরিচিতি', ready: false },
+      { n: 8, t: 'বাংলাদেশের সামাজিক সমস্যা', ready: false },
+      { n: 9, t: 'বাংলাদেশে প্রবীণ ব্যক্তি ও নারীর অধিকার', ready: false },
+      { n: 10, t: 'এশিয়ার কয়েকটি দেশ', ready: false },
+      { n: 11, t: 'বাংলাদেশ ও আন্তর্জাতিক সহযোগিতা', ready: false }
+    ]
+  },
+  {
+    id: 'c7ict', lvl: 'C7', t: 'তথ্য ও যোগাযোগ প্রযুক্তি', en: 'ICT', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'প্রাত্যহিক জীবনে তথ্য ও যোগাযোগ প্রযুক্তি', ready: false },
+      { n: 2, t: 'কম্পিউটার-সংশ্লিষ্ট যন্ত্রপাতি', ready: false },
+      { n: 3, t: 'নিরাপদ ও নৈতিক ব্যবহার', ready: false },
+      { n: 4, t: 'ওয়ার্ড প্রসেসিং', ready: false },
+      { n: 5, t: 'শিক্ষায় ইন্টারনেটের ব্যবহার', ready: false }
+    ]
+  },
+  {
+    id: 'c7agr', lvl: 'C7', t: 'কৃষিশিক্ষা', en: 'Agriculture Studies', cls: 'সপ্তম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'কৃষি এবং আমাদের সংস্কৃতি', ready: false },
+      { n: 2, t: 'কৃষি প্রযুক্তি', ready: false },
+      { n: 3, t: 'কৃষি উপকরণ', ready: false },
+      { n: 4, t: 'কৃষি ও জলবায়ু', ready: false },
+      { n: 5, t: 'কৃষিজ উৎপাদন', ready: false },
+      { n: 6, t: 'বনায়ন', ready: false }
+    ]
+  },
+  {
     id: 'c6mat', lvl: 'C6', t: 'গণিত', en: 'Mathematics', cls: 'ষষ্ঠ শ্রেণি · NCTB',
     chapters: [
       { n: 1, t: 'স্বাভাবিক সংখ্যা ও ভগ্নাংশ', ready: true },
