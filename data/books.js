@@ -246,7 +246,7 @@ DK.books = [
       { n: 2, t: 'Unit 2: Pronouns and Possessives', ready: true },
       { n: 3, t: 'Unit 3: Adjectives', ready: true },
       { n: 4, t: 'Unit 4: Verbs and Tenses', ready: true },
-      { n: 5, t: 'Unit 5: Verbs: Modals', ready: false },
+      { n: 5, t: 'Unit 5: Verbs: Modals', ready: true },
       { n: 6, t: 'Unit 6: Kinds of Verbs', ready: false },
       { n: 7, t: 'Unit 7: The Adverb', ready: false },
       { n: 8, t: 'Unit 8: The Preposition', ready: false },
