@@ -253,7 +253,7 @@ DK.books = [
       { n: 9, t: 'Unit 9: Sentences', ready: true },
       { n: 10, t: 'Unit 10: Introductory ‘it’ & ‘there’', ready: true },
       { n: 11, t: 'Unit 11: Conditionals', ready: true },
-      { n: 12, t: 'Unit 12: The Passive', ready: false },
+      { n: 12, t: 'Unit 12: The Passive', ready: true },
       { n: 13, t: 'Unit 13: Speech', ready: false },
       { n: 14, t: 'Unit 14: Letters', ready: false },
       { n: 15, t: 'Unit 15: CV & Cover Letter', ready: false },
