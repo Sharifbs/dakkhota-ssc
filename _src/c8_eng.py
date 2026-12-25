@@ -1,8 +1,10 @@
 from c6_common import *
+from c78_eng_bn import W8 as W, BN8 as BN
 B='c8eng'; S=[1,13,20,34,44,62,80,94,113,132,141,145]
 def X(n,t,lessons,lf,terms,mcq,sa):
-  html='<h3>Lessons in this unit</h3>'+ul(lessons)+(box('def','Language Focus',lf) if lf else '')+'<p>Read the full texts and activities in the page images below.</p>'
-  C(B,n,t,t,S[n-1],S[n]-1,html,terms,mcq,sa,lt='Unit Summary & Language Focus',eng=True)
+  html='<h3>Lessons in this unit</h3>'+ul(lessons)+box('note','বাংলায় ইউনিটের সারকথা','<p>'+BN[n]+'</p>')+(box('def','Language Focus',lf) if lf else '')+'<p>শব্দার্থের তালিকা নিচে আছে; পুরো পাঠ ও অনুশীলনী পাতার ছবিতে পড়ো।</p>'
+  seen={t[0].lower() for t in terms}; terms=list(terms)+[tuple(x.split(':',1)) for x in W[n].split('|') if x.split(':',1)[0].lower() not in seen]
+  C(B,n,t,t,S[n-1],S[n]-1,html,terms,mcq,sa,lt='Unit Summary & Language Focus',eng=True,top=True)
 X(1,'A Glimpse of Our Culture',['<b>Folk Song</b> – people’s music passed down orally: Palligiti, Bhatiali, Jari, Sari; instruments like ektara and dotara (stamps issued on 21 July 2011).','<b>Nakshi Kantha</b> – embroidered quilts telling stories.','<b>Our Ethnic Communities</b>.','<b>Bangladeshi Cuisine</b>.','<b>The Children’s Songs</b> (poem).'],'<p>Vocabulary of culture: oral tradition, heritage, embroidery, cuisine.</p>',[('oral tradition','মৌখিক ঐতিহ্য'),('embroidery','সূচিকর্ম'),('cuisine','রন্ধনশৈলী')],
 [M('Folk music is passed down—',['orally','by email','in books only','by TV only'],0),M('Nakshi Kantha is a kind of—',['embroidered quilt','song','dance','dish'],0),M('Bhatiali is a—',['folk song','festival','dish','boat'],0)],[('What is folk music?','People’s music consisting of tunes and lyrics passed down orally for generations, reflecting their life.'),('Why is Nakshi Kantha famous?','For its beautiful embroidery that tells stories of rural life.')])
 X(2,'Food and Nutrition',['<b>Good Food / Kinds of Food</b> – nutrients: carbohydrate, protein, fat, vitamins, minerals, water.','<b>Our Daily Diet</b> – balanced diet.','<b>A Delicious Dish</b> – recipe and instructions.','<b>The Little Plant</b> (poem) – a seed sleeps underground until sun and rain wake it up.'],'<p>Countable/uncountable food nouns; instructions with imperatives: <i>Wash the rice. Boil the water.</i></p>',[('nutrition','পুষ্টি'),('sprout','অঙ্কুরিত হওয়া')],

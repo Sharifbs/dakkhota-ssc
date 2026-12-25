@@ -1,8 +1,10 @@
 from c6_common import *
+from c78_eng_bn import W7 as W, BN7 as BN
 B='c7eng'; S=[1,10,16,26,48,55,72,86,98,108]
 def X(n,t,lessons,lf,terms,mcq,sa):
-  html='<h3>Lessons in this unit</h3>'+ul(lessons)+(box('def','Language Focus',lf) if lf else '')+'<p>Read the full texts and activities in the page images below.</p>'
-  C(B,n,t,t,S[n-1],S[n]-1,html,terms,mcq,sa,lt='Unit Summary & Language Focus',eng=True)
+  html='<h3>Lessons in this unit</h3>'+ul(lessons)+box('note','বাংলায় ইউনিটের সারকথা','<p>'+BN[n]+'</p>')+(box('def','Language Focus',lf) if lf else '')+'<p>শব্দার্থের তালিকা নিচে আছে; পুরো পাঠ ও অনুশীলনী পাতার ছবিতে পড়ো।</p>'
+  seen={t[0].lower() for t in terms}; terms=list(terms)+[tuple(x.split(':',1)) for x in W[n].split('|') if x.split(':',1)[0].lower() not in seen]
+  C(B,n,t,t,S[n-1],S[n]-1,html,terms,mcq,sa,lt='Unit Summary & Language Focus',eng=True,top=True)
 X(1,'Attention, Please',['<b>In the Classroom</b> – the teacher greets students and asks them to bring their English book and speak English.','<b>Outside School</b> – polite requests: “Can I borrow your pen?” “Could you help me?”','<b>In the Street / At a Bookshop / In a Restaurant</b> – asking for and giving directions, buying books, ordering food.','<b>At a Railway Station</b> – understanding announcements.'],'<p>Requests: <i>Can/Could/Would you…, please?</i> Replies: <i>Yes, of course. / Sorry, I can’t.</i> Instructions use imperatives: <i>Turn left. Go straight.</i></p>',[('announcement','ঘোষণা'),('request','অনুরোধ')],
 [M('A polite request begins with—',['Could you…?','You must…','Do it!','Never…'],0),M('“Sorry, I can\'t.” is a—',['refusal','request','greeting','command'],0),M('Announcements are usually heard at a—',['railway station','bedroom','kitchen','garden'],0)],[('Make a polite request to borrow a book.','Could you lend me your English book for a day, please?'),('How do you ask for directions?','Excuse me, could you tell me the way to the railway station, please?')])
 X(2,'My Study Guide',['<b>Find Your Word</b> – using a dictionary: alphabetical order, guide words, meaning and pronunciation.','<b>Find Your Chapter</b> – using the contents page and index of a book.'],'<p>Words in a dictionary are arranged alphabetically; if the first letters are the same, look at the second letter (cat, cow, cup).</p>',[('dictionary','অভিধান'),('index','নির্ঘণ্ট'),('contents','সূচিপত্র')],
