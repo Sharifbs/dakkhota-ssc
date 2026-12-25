@@ -110,16 +110,16 @@ DK.books = [
   {
     id: 'c6egr', lvl: 'C6', t: 'English Grammar and Composition', en: 'English 2nd Paper', cls: 'ষষ্ঠ শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'Parts of Speech', ready: false },
-      { n: 2, t: 'The Tenses', ready: false },
-      { n: 3, t: 'Articles: a, an, the', ready: false },
-      { n: 4, t: 'Possessives', ready: false },
-      { n: 5, t: 'The -ing form of Verb: Gerund and Participle', ready: false },
-      { n: 6, t: 'Sentences', ready: false },
+      { n: 1, t: 'Parts of Speech', ready: true },
+      { n: 2, t: 'The Tenses', ready: true },
+      { n: 3, t: 'Articles: a, an, the', ready: true },
+      { n: 4, t: 'Possessives', ready: true },
+      { n: 5, t: 'The -ing form of Verb: Gerund and Participle', ready: true },
+      { n: 6, t: 'Sentences', ready: true },
       { n: 7, t: 'Introductory \'There\' and \'It\'', ready: false },
-      { n: 8, t: 'Punctuation and Capitalisation', ready: false },
-      { n: 9, t: 'Letters and E-mails', ready: false },
-      { n: 10, t: 'Writing Paragraphs', ready: false }
+      { n: 8, t: 'Punctuation and Capitalisation', ready: true },
+      { n: 9, t: 'Letters and E-mails', ready: true },
+      { n: 10, t: 'Writing Paragraphs', ready: true }
     ]
   },
   {
