@@ -221,9 +221,9 @@ DK.books = [
     cover: 'img/eft/book/p001.webp', contents: 'img/eft/book/p005.webp',
     chapters: [
       { n: 1, t: 'Unit 1: Sense of Self', ready: true },
-      { n: 2, t: 'Unit 2: Climate Change', ready: false },
-      { n: 3, t: 'Unit 3: Pastimes', ready: false },
-      { n: 4, t: 'Unit 4: Events and Festivals', ready: false },
+      { n: 2, t: 'Unit 2: Climate Change', ready: true },
+      { n: 3, t: 'Unit 3: Pastimes', ready: true },
+      { n: 4, t: 'Unit 4: Events and Festivals', ready: true },
       { n: 5, t: 'Unit 5: Problems Around Us', ready: false },
       { n: 6, t: 'Unit 6: Our Neighbours', ready: false },
       { n: 7, t: 'Unit 7: People Who Stand Out', ready: false },
