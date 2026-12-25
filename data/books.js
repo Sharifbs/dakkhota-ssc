@@ -262,7 +262,7 @@ DK.books = [
       { n: 18, t: 'Unit 18: Short Composition', ready: true },
       { n: 19, t: 'Unit 19: Completing Stories', ready: true },
       { n: 20, t: 'Unit 20: Writing Summaries', ready: true },
-      { n: 21, t: 'Unit 21: Describing Graphs and Charts', ready: false }
+      { n: 21, t: 'Unit 21: Describing Graphs and Charts', ready: true }
     ]
   },
   {
