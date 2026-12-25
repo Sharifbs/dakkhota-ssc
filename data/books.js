@@ -47,15 +47,15 @@ DK.books = [
   {
     id: 'c8anp', lvl: 'C8', t: 'আনন্দপাঠ', en: 'Bangla Rapid Reader', cls: 'অষ্টম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'কাকতাড়ুয়া', ready: false },
-      { n: 2, t: 'নয়া পত্তন', ready: false },
-      { n: 3, t: 'হেমপ্যাথি, এ্যালোপ্যাথি', ready: false },
-      { n: 4, t: 'ডেভিড কপারফিল্ড', ready: false },
-      { n: 5, t: 'মুক্তি', ready: false },
-      { n: 6, t: 'ফিলিস্তিনের চিঠি', ready: false },
-      { n: 7, t: 'তিরন্দাজ', ready: false },
-      { n: 8, t: 'মানসিংহ ও ঈসা খাঁ', ready: false },
-      { n: 9, t: 'কাবুলের শেষ প্রহরে', ready: false }
+      { n: 1, t: 'কাকতাড়ুয়া', ready: true },
+      { n: 2, t: 'নয়া পত্তন', ready: true },
+      { n: 3, t: 'হেমপ্যাথি, এ্যালোপ্যাথি', ready: true },
+      { n: 4, t: 'ডেভিড কপারফিল্ড', ready: true },
+      { n: 5, t: 'মুক্তি', ready: true },
+      { n: 6, t: 'ফিলিস্তিনের চিঠি', ready: true },
+      { n: 7, t: 'তিরন্দাজ', ready: true },
+      { n: 8, t: 'মানসিংহ ও ঈসা খাঁ', ready: true },
+      { n: 9, t: 'কাবুলের শেষ প্রহরে', ready: true }
     ]
   },
   {
