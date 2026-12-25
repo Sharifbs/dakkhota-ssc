@@ -61,15 +61,15 @@ DK.books = [
   {
     id: 'c7anp', lvl: 'C7', t: 'আনন্দপাঠ', en: 'Bangla Rapid Reader', cls: 'সপ্তম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'তোতা-কাহিনি', ready: false },
-      { n: 2, t: 'জিদ', ready: false },
-      { n: 3, t: 'খুদে গোয়েন্দার অভিযান', ready: false },
-      { n: 4, t: 'দীক্ষা', ready: false },
-      { n: 5, t: 'পদ্য লেখার জোরে', ready: false },
-      { n: 6, t: 'কোকিল', ready: false },
-      { n: 7, t: 'কিং লিয়ার', ready: false },
-      { n: 8, t: 'যুদ্ধক্ষেত্রে পিতাপুত্র', ready: false },
-      { n: 9, t: 'জাগো সুন্দর', ready: false }
+      { n: 1, t: 'তোতা-কাহিনি', ready: true },
+      { n: 2, t: 'জিদ', ready: true },
+      { n: 3, t: 'খুদে গোয়েন্দার অভিযান', ready: true },
+      { n: 4, t: 'দীক্ষা', ready: true },
+      { n: 5, t: 'পদ্য লেখার জোরে', ready: true },
+      { n: 6, t: 'কোকিল', ready: true },
+      { n: 7, t: 'কিং লিয়ার', ready: true },
+      { n: 8, t: 'যুদ্ধক্ষেত্রে পিতাপুত্র', ready: true },
+      { n: 9, t: 'জাগো সুন্দর', ready: true }
     ]
   },
   {
