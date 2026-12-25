@@ -75,15 +75,15 @@ DK.books = [
   {
     id: 'c7eng', lvl: 'C7', t: 'English For Today', en: 'English 1st Paper', cls: 'সপ্তম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'Attention, Please', ready: false },
-      { n: 2, t: 'My Study Guide', ready: false },
-      { n: 3, t: 'What are Friends for?', ready: false },
-      { n: 4, t: 'People Who Make a Difference', ready: false },
-      { n: 5, t: 'Great Women to Remember', ready: false },
-      { n: 6, t: 'Leisure', ready: false },
-      { n: 7, t: 'Games and Sports', ready: false },
-      { n: 8, t: 'Likes and Dislikes', ready: false },
-      { n: 9, t: 'Climate Change', ready: false }
+      { n: 1, t: 'Attention, Please', ready: true },
+      { n: 2, t: 'My Study Guide', ready: true },
+      { n: 3, t: 'What are Friends for?', ready: true },
+      { n: 4, t: 'People Who Make a Difference', ready: true },
+      { n: 5, t: 'Great Women to Remember', ready: true },
+      { n: 6, t: 'Leisure', ready: true },
+      { n: 7, t: 'Games and Sports', ready: true },
+      { n: 8, t: 'Likes and Dislikes', ready: true },
+      { n: 9, t: 'Climate Change', ready: true }
     ]
   },
   {
