@@ -57,16 +57,16 @@ DK.books = [
   {
     id: 'c6anp', lvl: 'C6', t: 'আনন্দপাঠ', en: 'Bangla Rapid Reader', cls: 'ষষ্ঠ শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'সাত ভাই চম্পা', ready: false },
-      { n: 2, t: 'আলাউদ্দিনের চেরাগ', ready: false },
-      { n: 3, t: 'আষাঢ়ের এক রাতে', ready: false },
-      { n: 4, t: 'মামার বিয়ের বরযাত্রী', ready: false },
-      { n: 5, t: 'আদুভাই', ready: false },
-      { n: 6, t: 'হলুদ টিয়া সাদা টিয়া (মারমা রূপকথা)', ready: false },
-      { n: 7, t: 'একটি সুখী গাছের গল্প', ready: false },
-      { n: 8, t: 'অতিথি', ready: false },
-      { n: 9, t: 'অমল ও দইওয়ালা', ready: false },
-      { n: 10, t: 'বিলাতের প্রকৃতি', ready: false }
+      { n: 1, t: 'সাত ভাই চম্পা', ready: true },
+      { n: 2, t: 'আলাউদ্দিনের চেরাগ', ready: true },
+      { n: 3, t: 'আষাঢ়ের এক রাতে', ready: true },
+      { n: 4, t: 'মামার বিয়ের বরযাত্রী', ready: true },
+      { n: 5, t: 'আদুভাই', ready: true },
+      { n: 6, t: 'হলুদ টিয়া সাদা টিয়া (মারমা রূপকথা)', ready: true },
+      { n: 7, t: 'একটি সুখী গাছের গল্প', ready: true },
+      { n: 8, t: 'অতিথি', ready: true },
+      { n: 9, t: 'অমল ও দইওয়ালা', ready: true },
+      { n: 10, t: 'বিলাতের প্রকৃতি', ready: true }
     ]
   },
   {
