@@ -258,10 +258,10 @@ DK.books = [
       { n: 14, t: 'Unit 14: Letters', ready: true },
       { n: 15, t: 'Unit 15: CV & Cover Letter', ready: true },
       { n: 16, t: 'Unit 16: E-mails', ready: true },
-      { n: 17, t: 'Unit 17: Short Composition: Paragraphs', ready: false },
-      { n: 18, t: 'Unit 18: Short Composition', ready: false },
-      { n: 19, t: 'Unit 19: Completing Stories', ready: false },
-      { n: 20, t: 'Unit 20: Writing Summaries', ready: false },
+      { n: 17, t: 'Unit 17: Short Composition: Paragraphs', ready: true },
+      { n: 18, t: 'Unit 18: Short Composition', ready: true },
+      { n: 19, t: 'Unit 19: Completing Stories', ready: true },
+      { n: 20, t: 'Unit 20: Writing Summaries', ready: true },
       { n: 21, t: 'Unit 21: Describing Graphs and Charts', ready: false }
     ]
   },
