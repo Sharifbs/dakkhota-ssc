@@ -38,20 +38,20 @@ DK.books = [
   {
     id: 'c6bgr', lvl: 'C6', t: 'বাংলা ভাষার ব্যাকরণ ও নির্মিতি', en: 'Bangla 2nd Paper', cls: 'ষষ্ঠ শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'ভাষা ও বাংলা ভাষা', ready: false },
-      { n: 2, t: 'ধ্বনিতত্ত্ব', ready: false },
-      { n: 3, t: 'রূপতত্ত্ব', ready: false },
-      { n: 4, t: 'বাক্যতত্ত্ব', ready: false },
-      { n: 5, t: 'বাগর্থ', ready: false },
-      { n: 6, t: 'বানান', ready: false },
-      { n: 7, t: 'বিরামচিহ্ন', ready: false },
-      { n: 8, t: 'অভিধান', ready: false },
-      { n: 9, t: 'অনুধাবন', ready: false },
-      { n: 10, t: 'সারাংশ ও সারমর্ম রচনা', ready: false },
-      { n: 11, t: 'ভাবসম্প্রসারণ', ready: false },
-      { n: 12, t: 'পত্র রচনা', ready: false },
-      { n: 13, t: 'অনুচ্ছেদ রচনা', ready: false },
-      { n: 14, t: 'প্রবন্ধ রচনা', ready: false }
+      { n: 1, t: 'ভাষা ও বাংলা ভাষা', ready: true },
+      { n: 2, t: 'ধ্বনিতত্ত্ব', ready: true },
+      { n: 3, t: 'রূপতত্ত্ব', ready: true },
+      { n: 4, t: 'বাক্যতত্ত্ব', ready: true },
+      { n: 5, t: 'বাগর্থ', ready: true },
+      { n: 6, t: 'বানান', ready: true },
+      { n: 7, t: 'বিরামচিহ্ন', ready: true },
+      { n: 8, t: 'অভিধান', ready: true },
+      { n: 9, t: 'অনুধাবন', ready: true },
+      { n: 10, t: 'সারাংশ ও সারমর্ম রচনা', ready: true },
+      { n: 11, t: 'ভাবসম্প্রসারণ', ready: true },
+      { n: 12, t: 'পত্র রচনা', ready: true },
+      { n: 13, t: 'অনুচ্ছেদ রচনা', ready: true },
+      { n: 14, t: 'প্রবন্ধ রচনা', ready: true }
     ]
   },
   {
