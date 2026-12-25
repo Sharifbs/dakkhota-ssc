@@ -213,11 +213,15 @@
     crumb.textContent = b.t + ' · ' + chw(b) + bn(d.num);
     var h = band(b.t + ' · ' + chw(b) + bn(d.num), d.title);
     h += '<div class="card lesson"><div class="ct"><span class="ic">📘</span>পাঠ ' + bn(k) + ': ' + l.t + '</div>';
-    h += l.pages.map(function (p) { return '<img class="pageimg" loading="lazy" src="img/' + b.id + '/book/' + p + '.webp" alt="পাঠ্যবইয়ের পাতা">'; }).join('');
-    if (l.pages.length) h += '<div class="zoomhint">বইয়ের পাতায় চাপ দিলে বড় করে পড়া যাবে</div>';
-    if (l.terms) h += '<div class="sub">📖 পরিভাষা (শব্দার্থ)</div><div class="content">' + l.terms + '</div>';
-    if (l.solve) h += '<div class="sub">✅ এই পাতার প্রশ্ন ও কাজের সমাধান</div><div class="content solve">' + l.solve + '</div>';
-    if (l.html) h += '<div class="sub">💡 সহজ ব্যাখ্যা ও নোট</div><div class="content">' + l.html + '</div>';
+    var imgs = l.pages.map(function (p) { return '<img class="pageimg" loading="lazy" src="img/' + b.id + '/book/' + p + '.webp" alt="পাঠ্যবইয়ের পাতা">'; }).join('') + (l.pages.length ? '<div class="zoomhint">বইয়ের পাতায় চাপ দিলে বড় করে পড়া যাবে</div>' : '');
+    var trm = l.terms ? '<div class="sub">📖 Word Meanings (শব্দার্থ)</div><div class="content">' + l.terms + '</div>' : '';
+    var nts = l.html ? '<div class="sub">💡 সহজ ব্যাখ্যা ও নোট</div><div class="content">' + l.html + '</div>' : '';
+    if (l.top) { h += nts + trm + '<div class="sub">📄 বইয়ের পাতা</div>' + imgs; }
+    else {
+      h += imgs + trm.replace('Word Meanings (শব্দার্থ)', 'পরিভাষা (শব্দার্থ)');
+      if (l.solve) h += '<div class="sub">✅ এই পাতার প্রশ্ন ও কাজের সমাধান</div><div class="content solve">' + l.solve + '</div>';
+      h += nts;
+    }
     h += pager(b, d, 'l' + k) + '</div>';
     setView(h, 'পাঠ ' + bn(k) + ': ' + l.t);
     markSeen(b, d, 'l' + k, chw(b) + bn(d.num) + ' · পাঠ ' + bn(k) + ': ' + l.t);

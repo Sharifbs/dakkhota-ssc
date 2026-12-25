@@ -1,8 +1,10 @@
 from c6_common import *
+from c6_eng_bn import W,BN
 B='c6eng'; S=[1,4,7,9,13,17,19,21,28,33,37,39,42,46,49,52,53,56,60,61,63,65,68,71,75,78,83,84,86,88,90,92,94,101]
 def X(n,t,summ,lf,terms,mcq,sa):
-  html='<h3>Lesson Summary</h3>'+summ+(box('def','Language Focus',lf) if lf else '')+'<p>Read the full lesson and activities in the page images below.</p>'
-  C(B,n,t,t,S[n-1],S[n]-1,html,terms,mcq,sa,lt='Lesson Summary & Language Focus',eng=True)
+  html='<h3>Lesson Summary</h3>'+summ+box('note','বাংলায় পাঠের সারকথা','<p>'+BN[n]+'</p>')+(box('def','Language Focus',lf) if lf else '')+'<p>শব্দার্থের তালিকা নিচে আছে; পুরো পাঠ ও অনুশীলনী পাতার ছবিতে পড়ো।</p>'
+  seen={t[0].lower() for t in terms}; terms=list(terms)+[tuple(x.split(':',1)) for x in W[n].split('|') if x.split(':',1)[0].lower() not in seen]
+  C(B,n,t,t,S[n-1],S[n]-1,html,terms,mcq,sa,lt='Lesson Summary & Language Focus',eng=True,top=True)
 X(1,'Going to a New School','<p>Tarun has moved to a new city with his parents. His new teacher gives him a form to fill out about himself: his name, age, height, eyes, hair, what he is good at, his hobbies and his likes and dislikes. Then we read about his first day at the new school: he was nervous at first, but his teacher and classmates welcomed him warmly, and he felt happy.</p>','<p>Describing yourself: <i>I am 11 years old. I have brown eyes. I am good at drawing. My hobby is reading.</i> Synonyms: frightened = afraid, happy = glad, excited = thrilled, interesting = amusing.</p>',[('frightened','ভীত'),('thrilled','রোমাঞ্চিত'),('warmly','আন্তরিকভাবে')],
 [M('Tarun moved to a new city with his—',['friends','parents','uncle','teacher'],1),M('The synonym of “afraid” is—',['glad','frightened','thrilled','amusing'],1),M('Who gave Tarun the form?',['his father','his new teacher','the headmaster','his friend'],1)],
 [('Why did Tarun fill out the form?','Because his new teacher wanted to know more about him.'),('How did you feel on your first day at school? (write 2 sentences)','I felt a little shy on my first day. But soon I made new friends and felt happy.')])
