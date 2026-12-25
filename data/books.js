@@ -231,8 +231,8 @@ DK.books = [
       { n: 9, t: 'Unit 9: Unconventional Jobs', ready: true },
       { n: 10, t: 'Unit 10: Dreams', ready: true },
       { n: 11, t: 'Unit 11: Reading from English Literature', ready: true },
-      { n: 12, t: 'Unit 12: Roots', ready: false },
-      { n: 13, t: 'Unit 13: Loneliness', ready: false },
+      { n: 12, t: 'Unit 12: Roots', ready: true },
+      { n: 13, t: 'Unit 13: Loneliness', ready: true },
       { n: 14, t: 'Unit 14: Renewable Energy', ready: false },
       { n: 15, t: 'Unit 15: Media and Modes of E-communication', ready: false },
       { n: 16, t: 'Unit 16: Graffiti', ready: false }
