@@ -250,7 +250,7 @@ DK.books = [
       { n: 6, t: 'Unit 6: Kinds of Verbs', ready: true },
       { n: 7, t: 'Unit 7: The Adverb', ready: true },
       { n: 8, t: 'Unit 8: The Preposition', ready: true },
-      { n: 9, t: 'Unit 9: Sentences', ready: false },
+      { n: 9, t: 'Unit 9: Sentences', ready: true },
       { n: 10, t: 'Unit 10: Introductory ‘it’ & ‘there’', ready: false },
       { n: 11, t: 'Unit 11: Conditionals', ready: false },
       { n: 12, t: 'Unit 12: The Passive', ready: false },
