@@ -1,5 +1,168 @@
 DK.books = [
   {
+    id: 'c6mat', lvl: 'C6', t: 'গণিত', en: 'Mathematics', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'স্বাভাবিক সংখ্যা ও ভগ্নাংশ', ready: true },
+      { n: 2, t: 'অনুপাত ও শতকরা', ready: true },
+      { n: 3, t: 'পূর্ণসংখ্যা', ready: true },
+      { n: 4, t: 'বীজগণিতীয় রাশি', ready: true },
+      { n: 5, t: 'সরল সমীকরণ', ready: true },
+      { n: 6, t: 'জ্যামিতির মৌলিক ধারণা', ready: true },
+      { n: 7, t: 'ব্যবহারিক জ্যামিতি', ready: true },
+      { n: 8, t: 'তথ্য ও উপাত্ত', ready: true }
+    ]
+  },
+  {
+    id: 'c6cha', lvl: 'C6', t: 'চারুপাঠ', en: 'Bangla 1st Paper', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'সততার পুরস্কার', ready: false },
+      { n: 2, t: 'মিনু', ready: false },
+      { n: 3, t: 'নীল নদ আর পিরামিডের দেশ', ready: false },
+      { n: 4, t: 'তোলপাড়', ready: false },
+      { n: 5, t: 'আকাশ', ready: false },
+      { n: 6, t: 'মাদার তেরেসা', ready: false },
+      { n: 7, t: 'আমাদের লোকশিল্প', ready: false },
+      { n: 8, t: 'কত কাল ধরে', ready: false },
+      { n: 9, t: 'কার্টুন, ব্যঙ্গচিত্র ও পোস্টারের ভাষা', ready: false },
+      { n: 10, t: 'জন্মভূমি', ready: false },
+      { n: 11, t: 'সুখ', ready: false },
+      { n: 12, t: 'মানুষ জাতি', ready: false },
+      { n: 13, t: 'ঝিঙে ফুল', ready: false },
+      { n: 14, t: 'আসমানি', ready: false },
+      { n: 15, t: 'চিঠি বিলি', ready: false },
+      { n: 16, t: 'বাঁচতে দাও', ready: false },
+      { n: 17, t: 'পাখির কাছে ফুলের কাছে', ready: false },
+      { n: 18, t: 'ফাগুন মাস', ready: false }
+    ]
+  },
+  {
+    id: 'c6bgr', lvl: 'C6', t: 'বাংলা ভাষার ব্যাকরণ ও নির্মিতি', en: 'Bangla 2nd Paper', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'ভাষা ও বাংলা ভাষা', ready: false },
+      { n: 2, t: 'ধ্বনিতত্ত্ব', ready: false },
+      { n: 3, t: 'রূপতত্ত্ব', ready: false },
+      { n: 4, t: 'বাক্যতত্ত্ব', ready: false },
+      { n: 5, t: 'বাগর্থ', ready: false },
+      { n: 6, t: 'বানান', ready: false },
+      { n: 7, t: 'বিরামচিহ্ন', ready: false },
+      { n: 8, t: 'অভিধান', ready: false },
+      { n: 9, t: 'অনুধাবন', ready: false },
+      { n: 10, t: 'সারাংশ ও সারমর্ম রচনা', ready: false },
+      { n: 11, t: 'ভাবসম্প্রসারণ', ready: false },
+      { n: 12, t: 'পত্র রচনা', ready: false },
+      { n: 13, t: 'অনুচ্ছেদ রচনা', ready: false },
+      { n: 14, t: 'প্রবন্ধ রচনা', ready: false }
+    ]
+  },
+  {
+    id: 'c6anp', lvl: 'C6', t: 'আনন্দপাঠ', en: 'Bangla Rapid Reader', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'সাত ভাই চম্পা', ready: false },
+      { n: 2, t: 'আলাউদ্দিনের চেরাগ', ready: false },
+      { n: 3, t: 'আষাঢ়ের এক রাতে', ready: false },
+      { n: 4, t: 'মামার বিয়ের বরযাত্রী', ready: false },
+      { n: 5, t: 'আদুভাই', ready: false },
+      { n: 6, t: 'হলুদ টিয়া সাদা টিয়া (মারমা রূপকথা)', ready: false },
+      { n: 7, t: 'একটি সুখী গাছের গল্প', ready: false },
+      { n: 8, t: 'অতিথি', ready: false },
+      { n: 9, t: 'অমল ও দইওয়ালা', ready: false },
+      { n: 10, t: 'বিলাতের প্রকৃতি', ready: false }
+    ]
+  },
+  {
+    id: 'c6eng', lvl: 'C6', t: 'English For Today', en: 'English 1st Paper', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'Going to a New School', ready: false },
+      { n: 2, t: 'Congratulations! Well Done!', ready: false },
+      { n: 3, t: 'At a Railway Station', ready: false },
+      { n: 4, t: 'Where are You From?', ready: false },
+      { n: 5, t: 'Thanks for Your Work', ready: false },
+      { n: 6, t: 'It Smells Good!', ready: false },
+      { n: 7, t: 'Holding Hands', ready: false },
+      { n: 8, t: 'Grocery Shopping', ready: false },
+      { n: 9, t: 'Health is Wealth', ready: false },
+      { n: 10, t: 'Remedies: Modern and Traditional', ready: false },
+      { n: 11, t: 'Are You Listening?-1', ready: false },
+      { n: 12, t: 'An Unseen Beauty of Bangladesh', ready: false },
+      { n: 13, t: 'Our Pride', ready: false },
+      { n: 14, t: 'The Lion\'s Mane', ready: false },
+      { n: 15, t: 'An Old People\'s Home', ready: false },
+      { n: 16, t: 'Boats Sail on the Rivers', ready: false },
+      { n: 17, t: 'Are You Listening?-2', ready: false },
+      { n: 18, t: 'Make Your Snacks', ready: false },
+      { n: 19, t: 'Stop, Look and Listen', ready: false },
+      { n: 20, t: 'Hason Raja: The Mystic Bard of Bangladesh', ready: false },
+      { n: 21, t: 'Wonders of the World-1', ready: false },
+      { n: 22, t: 'Wonders of the World-2', ready: false },
+      { n: 23, t: 'We Live in a Global Village', ready: false },
+      { n: 24, t: 'Our Wage Earners', ready: false },
+      { n: 25, t: 'The Concert for Bangladesh', ready: false },
+      { n: 26, t: 'Buying Clothes', ready: false },
+      { n: 27, t: 'Andre', ready: false },
+      { n: 28, t: 'Are You Listening?-3', ready: false },
+      { n: 29, t: 'Taking a Test', ready: false },
+      { n: 30, t: 'What Should We do?', ready: false },
+      { n: 31, t: 'Too Much or Too Little Water', ready: false },
+      { n: 32, t: 'An Invitation for Robin', ready: false },
+      { n: 33, t: 'The Garden', ready: false }
+    ]
+  },
+  {
+    id: 'c6egr', lvl: 'C6', t: 'English Grammar and Composition', en: 'English 2nd Paper', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'Parts of Speech', ready: false },
+      { n: 2, t: 'The Tenses', ready: false },
+      { n: 3, t: 'Articles: a, an, the', ready: false },
+      { n: 4, t: 'Possessives', ready: false },
+      { n: 5, t: 'The -ing form of Verb: Gerund and Participle', ready: false },
+      { n: 6, t: 'Sentences', ready: false },
+      { n: 7, t: 'Introductory \'There\' and \'It\'', ready: false },
+      { n: 8, t: 'Punctuation and Capitalisation', ready: false },
+      { n: 9, t: 'Letters and E-mails', ready: false },
+      { n: 10, t: 'Writing Paragraphs', ready: false }
+    ]
+  },
+  {
+    id: 'c6sci', lvl: 'C6', t: 'বিজ্ঞান', en: 'Science', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ', ready: false },
+      { n: 2, t: 'জীবজগৎ', ready: false },
+      { n: 3, t: 'উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন', ready: false },
+      { n: 4, t: 'উদ্ভিদের বাহ্যিক বৈশিষ্ট্য', ready: false },
+      { n: 5, t: 'সালোকসংশ্লেষণ', ready: false },
+      { n: 6, t: 'সংবেদী অঙ্গ', ready: false },
+      { n: 7, t: 'পদার্থের বৈশিষ্ট্য এবং বাহ্যিক প্রভাব', ready: false },
+      { n: 8, t: 'মিশ্রণ', ready: false },
+      { n: 9, t: 'আলোর ঘটনা', ready: false },
+      { n: 10, t: 'গতি', ready: false },
+      { n: 11, t: 'বল এবং সরল যন্ত্র', ready: false },
+      { n: 12, t: 'পৃথিবীর উৎপত্তি ও গঠন', ready: false },
+      { n: 13, t: 'খাদ্য ও পুষ্টি', ready: false },
+      { n: 14, t: 'পরিবেশের ভারসাম্য এবং আমাদের জীবন', ready: false }
+    ]
+  },
+  {
+    id: 'c6ict', lvl: 'C6', t: 'তথ্য ও যোগাযোগ প্রযুক্তি', en: 'ICT', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি', ready: false },
+      { n: 2, t: 'তথ্য ও যোগাযোগ প্রযুক্তি সংশ্লিষ্ট যন্ত্রপাতি', ready: false },
+      { n: 3, t: 'তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার', ready: false },
+      { n: 4, t: 'ওয়ার্ড প্রসেসিং', ready: false },
+      { n: 5, t: 'ইন্টারনেট পরিচিতি', ready: false }
+    ]
+  },
+  {
+    id: 'c6agr', lvl: 'C6', t: 'কৃষিশিক্ষা', en: 'Agriculture Studies', cls: 'ষষ্ঠ শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'আমাদের জীবনে কৃষি', ready: false },
+      { n: 2, t: 'কৃষি প্রযুক্তি ও যন্ত্রপাতি', ready: false },
+      { n: 3, t: 'কৃষি উপকরণ', ready: false },
+      { n: 4, t: 'কৃষি ও জলবায়ু', ready: false },
+      { n: 5, t: 'কৃষিজ উৎপাদন', ready: false },
+      { n: 6, t: 'বনায়ন', ready: false }
+    ]
+  },
+  {
     id: 'spk', lvl: 'ALL', t: 'Spoken English Mastery', en: 'বিশেষ কোর্স · Beginner থেকে Advanced', cls: '৩০টি ইউনিট · ৩টি লেভেল · 🔊 উচ্চারণ শোনা ও 🎤 রেকর্ড করে অনুশীলন',
     chapters: [
       { n: 1, t: 'Beginner · Unit 1: Greetings & Introductions', ready: true },
