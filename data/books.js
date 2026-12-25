@@ -1,5 +1,169 @@
 DK.books = [
   {
+    id: 'c8mat', lvl: 'C8', t: 'গণিত', en: 'Mathematics', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'প্যাটার্ন', ready: true },
+      { n: 2, t: 'মুনাফা', ready: true },
+      { n: 3, t: 'পরিমাপ', ready: true },
+      { n: 4, t: 'বীজগণিতীয় সূত্রাবলি ও প্রয়োগ', ready: true },
+      { n: 5, t: 'বীজগণিতীয় ভগ্নাংশ', ready: true },
+      { n: 6, t: 'সরল সহসমীকরণ', ready: true },
+      { n: 7, t: 'সেট', ready: true },
+      { n: 8, t: 'চতুর্ভুজ', ready: true },
+      { n: 9, t: 'পিথাগোরাসের উপপাদ্য', ready: true },
+      { n: 10, t: 'বৃত্ত', ready: true },
+      { n: 11, t: 'তথ্য ও উপাত্ত', ready: true }
+    ]
+  },
+  {
+    id: 'c8sah', lvl: 'C8', t: 'সাহিত্য-কণিকা', en: 'Bangla 1st Paper', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'অতিথির স্মৃতি', ready: false },
+      { n: 2, t: 'পড়ে পাওয়া', ready: false },
+      { n: 3, t: 'ভাব ও কাজ', ready: false },
+      { n: 4, t: 'লাইব্রেরি', ready: false },
+      { n: 5, t: 'তৈলচিত্রের ভূত', ready: false },
+      { n: 6, t: 'সুখী মানুষ', ready: false },
+      { n: 7, t: 'শিল্পকলার নানা দিক', ready: false },
+      { n: 8, t: 'মংডুর পথে', ready: false },
+      { n: 9, t: 'বাংলা নববর্ষ', ready: false },
+      { n: 10, t: 'বাংলা ভাষার জন্মকথা', ready: false },
+      { n: 11, t: 'গণঅভ্যুত্থানের কথা', ready: false },
+      { n: 12, t: 'মানবধর্ম', ready: false },
+      { n: 13, t: 'বঙ্গভূমির প্রতি', ready: false },
+      { n: 14, t: 'প্রার্থনা', ready: false },
+      { n: 15, t: 'দুই বিঘা জমি', ready: false },
+      { n: 16, t: 'পাছে লোকে কিছু বলে', ready: false },
+      { n: 17, t: 'বাবুরের মহত্ত্ব', ready: false },
+      { n: 18, t: 'নারী', ready: false },
+      { n: 19, t: 'আবার আসিব ফিরে', ready: false },
+      { n: 20, t: 'রুপাই', ready: false },
+      { n: 21, t: 'নদীর স্বপ্ন', ready: false },
+      { n: 22, t: 'জাগো তবে অরণ্য কন্যারা', ready: false },
+      { n: 23, t: 'প্রার্থী', ready: false },
+      { n: 24, t: 'একুশের গান', ready: false }
+    ]
+  },
+  {
+    id: 'c8anp', lvl: 'C8', t: 'আনন্দপাঠ', en: 'Bangla Rapid Reader', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'কাকতাড়ুয়া', ready: false },
+      { n: 2, t: 'নয়া পত্তন', ready: false },
+      { n: 3, t: 'হেমপ্যাথি, এ্যালোপ্যাথি', ready: false },
+      { n: 4, t: 'ডেভিড কপারফিল্ড', ready: false },
+      { n: 5, t: 'মুক্তি', ready: false },
+      { n: 6, t: 'ফিলিস্তিনের চিঠি', ready: false },
+      { n: 7, t: 'তিরন্দাজ', ready: false },
+      { n: 8, t: 'মানসিংহ ও ঈসা খাঁ', ready: false },
+      { n: 9, t: 'কাবুলের শেষ প্রহরে', ready: false }
+    ]
+  },
+  {
+    id: 'c8bgr', lvl: 'C8', t: 'বাংলা ব্যাকরণ ও নির্মিতি', en: 'Bangla 2nd Paper', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'ভাষা', ready: false },
+      { n: 2, t: 'ধ্বনি ও বর্ণ', ready: false },
+      { n: 3, t: 'সন্ধি', ready: false },
+      { n: 4, t: 'শব্দ ও পদ', ready: false },
+      { n: 5, t: 'শব্দগঠন', ready: false },
+      { n: 6, t: 'বাক্য', ready: false },
+      { n: 7, t: 'বিরামচিহ্ন', ready: false },
+      { n: 8, t: 'বানান', ready: false },
+      { n: 9, t: 'অভিধান', ready: false },
+      { n: 10, t: 'শব্দার্থ', ready: false },
+      { n: 11, t: 'অনুধাবন শক্তি', ready: false },
+      { n: 12, t: 'সারাংশ ও সারমর্ম', ready: false },
+      { n: 13, t: 'ভাব-সম্প্রসারণ', ready: false },
+      { n: 14, t: 'পত্র রচনা', ready: false },
+      { n: 15, t: 'প্রবন্ধ রচনা', ready: false }
+    ]
+  },
+  {
+    id: 'c8isl', lvl: 'C8', t: 'ইসলাম শিক্ষা', en: 'Islam & Moral Education', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'আকাইদ', ready: false },
+      { n: 2, t: 'ইবাদত', ready: false },
+      { n: 3, t: 'কুরআন ও হাদিস শিক্ষা', ready: false },
+      { n: 4, t: 'আখলাক', ready: false },
+      { n: 5, t: 'আদর্শ জীবনচরিত', ready: false }
+    ]
+  },
+  {
+    id: 'c8eng', lvl: 'C8', t: 'English For Today', en: 'English 1st Paper', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'A Glimpse of Our Culture', ready: false },
+      { n: 2, t: 'Food and Nutrition', ready: false },
+      { n: 3, t: 'Health and Hygiene', ready: false },
+      { n: 4, t: 'Check Your References', ready: false },
+      { n: 5, t: 'Humans and Environment', ready: false },
+      { n: 6, t: 'Going on a Trip', ready: false },
+      { n: 7, t: 'Occupations at Risk', ready: false },
+      { n: 8, t: 'News! News! News!', ready: false },
+      { n: 9, t: 'Things that Have Changed Our Lives', ready: false },
+      { n: 10, t: 'Fables', ready: false },
+      { n: 11, t: 'Women\'s Role in Uprisings', ready: false }
+    ]
+  },
+  {
+    id: 'c8egr', lvl: 'C8', t: 'English Grammar and Composition', en: 'English 2nd Paper', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'Parts of Speech', ready: false },
+      { n: 2, t: 'Modals', ready: false },
+      { n: 3, t: 'Articles, Linking Words and Possessives', ready: false },
+      { n: 4, t: 'Degrees of Adjectives', ready: false },
+      { n: 5, t: 'Tenses', ready: false },
+      { n: 6, t: 'Infinitive, Gerund and Participle', ready: false },
+      { n: 7, t: 'Sentences', ready: false },
+      { n: 8, t: 'Voice', ready: false },
+      { n: 9, t: 'Direct and Indirect Speech', ready: false },
+      { n: 10, t: 'Suffixes and Prefixes', ready: false },
+      { n: 11, t: 'Capitalisation and Punctuation', ready: false },
+      { n: 12, t: 'Writing Process', ready: false },
+      { n: 13, t: 'Letter Writing', ready: false },
+      { n: 14, t: 'Writing Email', ready: false },
+      { n: 15, t: 'Developing Composition', ready: false }
+    ]
+  },
+  {
+    id: 'c8bgs', lvl: 'C8', t: 'বাংলাদেশ ও বিশ্বপরিচয়', en: 'Bangladesh & Global Studies', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'ঔপনিবেশিক যুগ ও বাংলার স্বাধীনতা সংগ্রাম', ready: true },
+      { n: 2, t: 'ঔপনিবেশিক যুগের প্রত্নতাত্ত্বিক ঐতিহ্য', ready: true },
+      { n: 3, t: 'বাংলাদেশের মুক্তিযুদ্ধ ও গণতান্ত্রিক সংগ্রাম', ready: true },
+      { n: 4, t: 'বাংলাদেশের অর্থনীতি', ready: true },
+      { n: 5, t: 'বাংলাদেশ: রাষ্ট্র ও সরকার ব্যবস্থা', ready: true },
+      { n: 6, t: 'বাংলাদেশের সাংস্কৃতিক পরিবর্তন', ready: true },
+      { n: 7, t: 'সামাজিকীকরণ', ready: true },
+      { n: 8, t: 'বাংলাদেশের বিভিন্ন নৃগোষ্ঠী', ready: true },
+      { n: 9, t: 'বাংলাদেশের সামাজিক সমস্যা', ready: true },
+      { n: 10, t: 'বাংলাদেশের জনসংখ্যা ও উন্নয়ন', ready: true },
+      { n: 11, t: 'বাংলাদেশে জলবায়ু ও দুর্যোগ মোকাবিলা', ready: true },
+      { n: 12, t: 'বাংলাদেশের প্রাকৃতিক সম্পদ', ready: true },
+      { n: 13, t: 'বাংলাদেশ এবং বিভিন্ন আঞ্চলিক ও আন্তর্জাতিক সহযোগী সংস্থা', ready: true }
+    ]
+  },
+  {
+    id: 'c8ict', lvl: 'C8', t: 'তথ্য ও যোগাযোগ প্রযুক্তি', en: 'ICT', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'তথ্য ও যোগাযোগ প্রযুক্তির গুরুত্ব', ready: false },
+      { n: 2, t: 'কম্পিউটার নেটওয়ার্ক', ready: false },
+      { n: 3, t: 'তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ও নৈতিক ব্যবহার', ready: false },
+      { n: 4, t: 'স্প্রেডশিটের ব্যবহার', ready: false },
+      { n: 5, t: 'শিক্ষা ও দৈনন্দিন জীবনে ইন্টারনেটের ব্যবহার', ready: false }
+    ]
+  },
+  {
+    id: 'c8agr', lvl: 'C8', t: 'কৃষিশিক্ষা', en: 'Agriculture Studies', cls: 'অষ্টম শ্রেণি · NCTB',
+    chapters: [
+      { n: 1, t: 'বাংলাদেশের কৃষি ও আন্তর্জাতিক প্রেক্ষাপট', ready: false },
+      { n: 2, t: 'কৃষিপ্রযুক্তি', ready: false },
+      { n: 3, t: 'কৃষি উপকরণ', ready: false },
+      { n: 4, t: 'কৃষি ও জলবায়ু', ready: false },
+      { n: 5, t: 'কৃষিজ উৎপাদন', ready: false },
+      { n: 6, t: 'বনায়ন', ready: false }
+    ]
+  },
+  {
     id: 'c7mat', lvl: 'C7', t: 'গণিত', en: 'Mathematics', cls: 'সপ্তম শ্রেণি · NCTB',
     chapters: [
       { n: 1, t: 'মূলদ ও অমূলদ সংখ্যা', ready: true },
