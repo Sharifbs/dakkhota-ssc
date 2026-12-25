@@ -91,17 +91,17 @@ DK.books = [
   {
     id: 'c8eng', lvl: 'C8', t: 'English For Today', en: 'English 1st Paper', cls: 'অষ্টম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'A Glimpse of Our Culture', ready: false },
-      { n: 2, t: 'Food and Nutrition', ready: false },
-      { n: 3, t: 'Health and Hygiene', ready: false },
-      { n: 4, t: 'Check Your References', ready: false },
-      { n: 5, t: 'Humans and Environment', ready: false },
-      { n: 6, t: 'Going on a Trip', ready: false },
-      { n: 7, t: 'Occupations at Risk', ready: false },
-      { n: 8, t: 'News! News! News!', ready: false },
-      { n: 9, t: 'Things that Have Changed Our Lives', ready: false },
-      { n: 10, t: 'Fables', ready: false },
-      { n: 11, t: 'Women\'s Role in Uprisings', ready: false }
+      { n: 1, t: 'A Glimpse of Our Culture', ready: true },
+      { n: 2, t: 'Food and Nutrition', ready: true },
+      { n: 3, t: 'Health and Hygiene', ready: true },
+      { n: 4, t: 'Check Your References', ready: true },
+      { n: 5, t: 'Humans and Environment', ready: true },
+      { n: 6, t: 'Going on a Trip', ready: true },
+      { n: 7, t: 'Occupations at Risk', ready: true },
+      { n: 8, t: 'News! News! News!', ready: true },
+      { n: 9, t: 'Things that Have Changed Our Lives', ready: true },
+      { n: 10, t: 'Fables', ready: true },
+      { n: 11, t: 'Women\'s Role in Uprisings', ready: true }
     ]
   },
   {
