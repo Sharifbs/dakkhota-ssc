@@ -39,8 +39,8 @@ DK.books = [
     cover: 'img/math/book/p001.webp', contents: 'img/math/book/p005.webp',
     chapters: [
       { n: 1, t: 'বাস্তব সংখ্যা', ready: true },
-      { n: 2, t: 'সেট ও ফাংশন', ready: false },
-      { n: 3, t: 'বীজগাণিতিক রাশি', ready: false },
+      { n: 2, t: 'সেট ও ফাংশন', ready: true },
+      { n: 3, t: 'বীজগাণিতিক রাশি', ready: true },
       { n: 4, t: 'সূচক ও লগারিদম', ready: false },
       { n: 5, t: 'এক চলকবিশিষ্ট সমীকরণ', ready: false },
       { n: 6, t: 'রেখা, কোণ ও ত্রিভুজ', ready: false },
