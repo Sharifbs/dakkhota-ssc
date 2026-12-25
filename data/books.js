@@ -213,7 +213,7 @@ DK.books = [
     cover: 'img/bsp/book/p001.webp', contents: 'img/bsp/book/p005.webp',
     chapters: [
       { n: 1, t: 'উপন্যাস: ১৯৭১', ready: true },
-      { n: 2, t: 'নাটক: বহিপীর', ready: false }
+      { n: 2, t: 'নাটক: বহিপীর', ready: true }
     ]
   },
   {
