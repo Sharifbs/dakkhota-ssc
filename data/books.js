@@ -107,21 +107,21 @@ DK.books = [
   {
     id: 'c8egr', lvl: 'C8', t: 'English Grammar and Composition', en: 'English 2nd Paper', cls: 'অষ্টম শ্রেণি · NCTB',
     chapters: [
-      { n: 1, t: 'Parts of Speech', ready: false },
-      { n: 2, t: 'Modals', ready: false },
-      { n: 3, t: 'Articles, Linking Words and Possessives', ready: false },
-      { n: 4, t: 'Degrees of Adjectives', ready: false },
-      { n: 5, t: 'Tenses', ready: false },
-      { n: 6, t: 'Infinitive, Gerund and Participle', ready: false },
-      { n: 7, t: 'Sentences', ready: false },
-      { n: 8, t: 'Voice', ready: false },
-      { n: 9, t: 'Direct and Indirect Speech', ready: false },
-      { n: 10, t: 'Suffixes and Prefixes', ready: false },
-      { n: 11, t: 'Capitalisation and Punctuation', ready: false },
-      { n: 12, t: 'Writing Process', ready: false },
-      { n: 13, t: 'Letter Writing', ready: false },
-      { n: 14, t: 'Writing Email', ready: false },
-      { n: 15, t: 'Developing Composition', ready: false }
+      { n: 1, t: 'Parts of Speech', ready: true },
+      { n: 2, t: 'Modals', ready: true },
+      { n: 3, t: 'Articles, Linking Words and Possessives', ready: true },
+      { n: 4, t: 'Degrees of Adjectives', ready: true },
+      { n: 5, t: 'Tenses', ready: true },
+      { n: 6, t: 'Infinitive, Gerund and Participle', ready: true },
+      { n: 7, t: 'Sentences', ready: true },
+      { n: 8, t: 'Voice', ready: true },
+      { n: 9, t: 'Direct and Indirect Speech', ready: true },
+      { n: 10, t: 'Suffixes and Prefixes', ready: true },
+      { n: 11, t: 'Capitalisation and Punctuation', ready: true },
+      { n: 12, t: 'Writing Process', ready: true },
+      { n: 13, t: 'Letter Writing', ready: true },
+      { n: 14, t: 'Writing Email', ready: true },
+      { n: 15, t: 'Developing Composition', ready: true }
     ]
   },
   {
