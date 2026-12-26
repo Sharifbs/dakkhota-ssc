@@ -265,7 +265,7 @@
     return h;
   }
   function bindQuiz(b, d, q) {
-    var key = 'quiz-' + b.id + '-' + d.num, st = store(key) || {};
+    var key = 'quiz-' + b.id + '-' + d.num + (q.id && q.id !== 'mcq' ? '-' + q.id : ''), st = store(key) || {};
     function mark(box, j, save) {
       var i = +box.dataset.i, a = q.quiz[i].a, ops = $$('.op', box), fb = $('.fb', box);
       box.classList.add('done');
