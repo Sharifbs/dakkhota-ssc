@@ -821,5 +821,11 @@ DK.books = [
       { n: 14, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৪', ready: true, part: true },
       { n: 15, t: 'বোর্ড পরীক্ষার প্রশ্ন ২০২৫', ready: true, part: true }
     ]
-  }
+  },
+  {
+    id: 'hfb1', lvl: 'HSC', t: 'ফিন্যান্স, ব্যাংকিং ও বিমা ১ম পত্র', en: 'Finance, Banking & Insurance 1st Paper', cls: 'একাদশ-দ্বাদশ শ্রেণি',
+    chapters: [
+      { n: 1, t: 'অর্থায়নের সূচনা', ready: true }
+    ]
+  },
 ];

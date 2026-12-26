@@ -81,7 +81,7 @@
     hac1: '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/><path d="M6.5 9h3M6.5 12h3M14.5 9h3M14.5 12h3"/>',
     hac2: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/><path d="M4 8l6-5 6 7 5-4"/>'
   };
-  var TONE = { acc: 'teal', fin: 'indigo', ent: 'amber', hac1: 'navy', hac2: 'plum' };
+  var TONE = { acc: 'teal', fin: 'indigo', ent: 'amber', hac1: 'navy', hac2: 'plum', hfb1: 'indigo' };
   var LV = { SSC: { t: 'SSC', sub: 'মাধ্যমিক · নবম-দশম শ্রেণি', tone: 'lv-ssc' }, HSC: { t: 'HSC', sub: 'উচ্চ মাধ্যমিক · একাদশ-দ্বাদশ শ্রেণি', tone: 'lv-hsc' } };
   ICON.math = '<path d="M4 4h16v16H4z"/><path d="M8 8h3M9.5 6.5v3M14 8h3M7 15l3 3M10 15l-3 3M14 15.5h3M14 17.5h3"/>';
   ICON.bsh = '<path d="M5 4h9l5 5v11H5z"/><path d="M14 4v5h5M8 13h8M8 16h6"/>';
@@ -94,8 +94,9 @@
   ICON.c6mat=ICON.math;ICON.c6cha=ICON.bsh;ICON.c6anp=ICON.bsp;ICON.c6bgr=ICON.bgr;ICON.c6eng=ICON.eft;ICON.c6egr=ICON.egc;
   ICON.c7mat=ICON.math;ICON.c7sap=ICON.bsh;ICON.c7anp=ICON.bsp;ICON.c7bgr=ICON.bgr;ICON.c7eng=ICON.eft;ICON.c7egr=ICON.egc;TONE.c7mat='navy';TONE.c7sap='amber';TONE.c7anp='plum';TONE.c7bgr='teal';TONE.c7eng='indigo';TONE.c7egr='teal';TONE.c7sci='teal';TONE.c7ict='navy';TONE.c7agr='amber';TONE.c7bgs='plum';
   ICON.c8mat=ICON.math;ICON.c8sah=ICON.bsh;ICON.c8anp=ICON.bsp;ICON.c8bgr=ICON.bgr;ICON.c8eng=ICON.eft;ICON.c8egr=ICON.egc;TONE.c8mat='navy';TONE.c8sah='amber';TONE.c8anp='plum';TONE.c8bgr='teal';TONE.c8eng='indigo';TONE.c8egr='teal';TONE.c8isl='teal';TONE.c8ict='navy';TONE.c8agr='amber';TONE.c8bgs='plum';
+  ICON.hfb1=ICON.fin||ICON.hac1;
   /* ---------- classes & groups ---------- */
-  var GRP = { acc: 'bus', fin: 'bus', ent: 'bus', hac1: 'bus', hac2: 'bus' };
+  var GRP = { acc: 'bus', fin: 'bus', ent: 'bus', hac1: 'bus', hac2: 'bus', hfb1: 'bus' };
   var GRPS = [{ k: 'com', t: 'সাধারণ (সবার জন্য)' }, { k: 'sci', t: 'বিজ্ঞান' }, { k: 'bus', t: 'ব্যবসায় শিক্ষা' }, { k: 'hum', t: 'মানবিক' }];
   var CLS = [
     { k: '6', t: 'ষষ্ঠ শ্রেণি', st: 'নিম্ন মাধ্যমিক', lvl: 'C6' }, { k: '7', t: 'সপ্তম শ্রেণি', st: 'নিম্ন মাধ্যমিক', lvl: 'C7' }, { k: '8', t: 'অষ্টম শ্রেণি', st: 'নিম্ন মাধ্যমিক', lvl: 'C8' },
