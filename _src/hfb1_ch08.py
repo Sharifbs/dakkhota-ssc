@@ -57,4 +57,7 @@ sa=[('মূলধন বাজেটিং কী?','দীর্ঘমেয�
 q=[{'id':'mcq','t':'বহুনির্বাচনি প্রশ্ন','quiz':mcq},{'id':'short','t':'জ্ঞান ও অনুধাবনমূলক প্রশ্নোত্তর','html':SA(sa)}]
 # NOIMG: no book pages (not an NCTB book)
 L=[dict(l,pages=[]) for l in L if 'ছবি' not in l['html'] and not l['t'].startswith(('সৃজনশীল','অনুশীলনী','কুইজ','গাণিতিক','জ্ঞান'))]
+from hfb1_cq08 import ITEMS as _CQ
+from cq_common import CQL as _CQL
+L.append(_CQL('বোর্ড সৃজনশীল প্রশ্ন ও সমাধান',_CQ))
 write('hfb1',8,'মূলধন বাজেটিং ও বিনিয়োগ সিদ্ধান্ত','Capital Budgeting and Investment Decision',L,q)

@@ -53,4 +53,7 @@ sa=[('আর্থিক বাজার কী?','যে স্থান বা
 q=[{'id':'mcq','t':'বহুনির্বাচনি প্রশ্ন','quiz':mcq},{'id':'short','t':'জ্ঞান ও অনুধাবনমূলক প্রশ্নোত্তর','html':SA(sa)}]
 # NOIMG: no book pages (not an NCTB book)
 L=[dict(l,pages=[]) for l in L if 'ছবি' not in l['html'] and not l['t'].startswith(('সৃজনশীল','অনুশীলনী','কুইজ','গাণিতিক','জ্ঞান'))]
+from hfb1_cq02 import ITEMS as _CQ
+from cq_common import CQL as _CQL
+L.append(_CQL('বোর্ড সৃজনশীল প্রশ্ন ও সমাধান',_CQ))
 write('hfb1',2,'আর্থিক বাজারের আইনগত দিকসমূহ','Legal Aspects of Financial Market',L,q)
