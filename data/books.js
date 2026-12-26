@@ -825,7 +825,7 @@ DK.books = [
   {
     id: 'hfb1', lvl: 'HSC', t: 'ফিন্যান্স, ব্যাংকিং ও বিমা ১ম পত্র', en: 'Finance, Banking & Insurance 1st Paper', cls: 'একাদশ-দ্বাদশ শ্রেণি',
     chapters: [
-      { n: 1, t: 'অর্থায়নের সূচনা', ready: true }, { n: 2, t: 'আর্থিক বাজারের আইনগত দিকসমূহ', ready: true }
+      { n: 1, t: 'অর্থায়নের সূচনা', ready: true }, { n: 2, t: 'আর্থিক বাজারের আইনগত দিকসমূহ', ready: true }, { n: 3, t: 'অর্থের সময়মূল্য', ready: true }
     ]
   },
 ];
