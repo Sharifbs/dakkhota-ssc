@@ -396,3 +396,6 @@ def T_port_case(loser, winner):
 
 def T_port_ok(rp, target, sp=None):
     return ans(f'পোর্টফোলিও আয় {b(round(rp,2))}%, যা প্রত্যাশিত {b(target)}%-এর ' + ('বেশি বা সমান; তাছাড়া দুটি শেয়ারে ভাগ করায় ঝুঁকিও কমে। তাই পোর্টফোলিও বিনিয়োগ যৌক্তিক।' if rp >= target else 'কম; তাই পোর্টফোলিও বিনিয়োগ যৌক্তিক নয়।'))
+
+def tb(hd, rows):
+    return '<table><tr>' + ''.join(f'<th>{x}</th>' for x in hd) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</table>'
